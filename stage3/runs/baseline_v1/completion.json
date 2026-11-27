@@ -1,0 +1,12 @@
+{
+  "constant_controls": 2,
+  "elapsed_seconds": 81.47587839800008,
+  "exact_paper_reproduction": false,
+  "model_runs": 12,
+  "optimization_performed": false,
+  "stage2_preservation": {
+    "all_unchanged": true,
+    "files_verified": 39
+  },
+  "status": "success"
+}

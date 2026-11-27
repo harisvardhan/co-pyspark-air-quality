@@ -1,0 +1,34 @@
+{
+  "protocol_version": "stage3-v1.0",
+  "classification": "PROVISIONAL untuned paper baselines with separate chronological diagnostics",
+  "stage2_protocol_sha256": "31bd557cacf2ab3e8588393ee835837700c991fc17065641eee07f2898bd1c25",
+  "pyspark_version": "4.0.1",
+  "master": "local[2]",
+  "spark_conf": {
+    "spark.driver.memory": "2g",
+    "spark.driver.maxResultSize": "256m",
+    "spark.sql.shuffle.partitions": "4",
+    "spark.default.parallelism": "2",
+    "spark.sql.adaptive.enabled": "false",
+    "spark.sql.timestampType": "TIMESTAMP_NTZ",
+    "spark.sql.session.timeZone": "UTC",
+    "spark.ui.enabled": "false",
+    "spark.ui.showConsoleProgress": "false",
+    "spark.driver.host": "127.0.0.1",
+    "spark.driver.bindAddress": "127.0.0.1",
+    "spark.memory.fraction": "0.4",
+    "spark.sql.execution.arrow.pyspark.enabled": "false"
+  },
+  "timestamp_note": "UTC session setting ensures deterministic display; source values use TIMESTAMP_NTZ and are not claimed to be UTC instants.",
+  "partition_layout": "repartition(2, source_row), sortWithinPartitions(source_row); preserve split labels",
+  "metrics": [
+    "r2",
+    "rmse",
+    "mae",
+    "mse",
+    "mape_pct"
+  ],
+  "model_parameters": "Unmodified model_parameters_planned from frozen Stage 2 protocol",
+  "extra_statistical_experiments": "None; only six paper variants per split plus training-mean sanity controls",
+  "runtime_note": "Per-model runtime includes fit, transform/materialization, evaluation, prediction export and model serialization; excludes startup and initial validation."
+}

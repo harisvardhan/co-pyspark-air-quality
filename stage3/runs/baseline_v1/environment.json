@@ -1,0 +1,34 @@
+{
+  "default_parallelism": 2,
+  "driver_memory_note": "2 GiB JVM heap; total JVM/Python/native memory may exceed heap",
+  "java": "openjdk version \"21.0.13\" 2026-10-20\nOpenJDK Runtime Environment (build 21.0.13+9-1-deb13u2-Debian)\nOpenJDK 64-Bit Server VM (build 21.0.13+9-1-deb13u2-Debian, mixed mode, sharing)",
+  "jvm_max_heap_bytes": 2147483648,
+  "master": "local[2]",
+  "packages": {
+    "numpy": "2.3.5",
+    "openpyxl": "3.1.5",
+    "pandas": "2.2.3",
+    "py4j": "0.10.9.9",
+    "pyspark": "4.0.1"
+  },
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "python_executable": "/workspace/work/CO_PySpark_Project/.venv-stage3/bin/python",
+  "scope": "Cloud runtime, not inspection of user laptop",
+  "spark_conf": {
+    "spark.default.parallelism": "2",
+    "spark.driver.bindAddress": "127.0.0.1",
+    "spark.driver.host": "127.0.0.1",
+    "spark.driver.maxResultSize": "256m",
+    "spark.driver.memory": "2g",
+    "spark.memory.fraction": "0.4",
+    "spark.sql.adaptive.enabled": "false",
+    "spark.sql.execution.arrow.pyspark.enabled": "false",
+    "spark.sql.session.timeZone": "UTC",
+    "spark.sql.shuffle.partitions": "4",
+    "spark.sql.timestampType": "TIMESTAMP_NTZ",
+    "spark.ui.enabled": "false",
+    "spark.ui.showConsoleProgress": "false"
+  },
+  "spark_jvm_version": "4.0.1"
+}

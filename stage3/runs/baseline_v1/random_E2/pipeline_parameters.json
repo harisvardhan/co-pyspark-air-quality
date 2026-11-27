@@ -1,0 +1,51 @@
+[
+  {
+    "class": "VectorAssembler",
+    "params": {
+      "handleInvalid": "error",
+      "inputCols": [
+        "pt08_s1_co",
+        "c6h6_gt",
+        "pt08_s2_nmhc",
+        "nox_gt",
+        "pt08_s3_nox",
+        "no2_gt",
+        "pt08_s4_no2",
+        "pt08_s5_o3",
+        "temperature",
+        "relative_humidity",
+        "absolute_humidity",
+        "hour"
+      ],
+      "outputCol": "raw_features"
+    }
+  },
+  {
+    "class": "MinMaxScalerModel",
+    "params": {
+      "inputCol": "raw_features",
+      "max": 1.0,
+      "min": 0.0,
+      "outputCol": "features"
+    }
+  },
+  {
+    "class": "LinearRegressionModel",
+    "params": {
+      "aggregationDepth": 2,
+      "elasticNetParam": 0.0,
+      "epsilon": 1.35,
+      "featuresCol": "features",
+      "fitIntercept": true,
+      "labelCol": "co_gt",
+      "loss": "squaredError",
+      "maxBlockSizeInMB": 0.0,
+      "maxIter": 100,
+      "predictionCol": "prediction",
+      "regParam": 0.0,
+      "solver": "auto",
+      "standardization": false,
+      "tol": 1e-06
+    }
+  }
+]

@@ -1,0 +1,47 @@
+WARNING: The directory '/home/agent/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Collecting pandas==2.2.3 (from -r /workspace/work/CO_PySpark_Project/requirements.txt (line 1))
+  Downloading pandas-2.2.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (89 kB)
+Collecting numpy==2.3.5 (from -r /workspace/work/CO_PySpark_Project/requirements.txt (line 2))
+  Downloading numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting openpyxl==3.1.5 (from -r /workspace/work/CO_PySpark_Project/requirements.txt (line 3))
+  Downloading openpyxl-3.1.5-py2.py3-none-any.whl.metadata (2.5 kB)
+Collecting pyspark==4.0.1 (from -r requirements-spark.txt (line 3))
+  Downloading pyspark-4.0.1.tar.gz (434.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 434.2/434.2 MB 22.9 MB/s eta 0:00:00
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting python-dateutil>=2.8.2 (from pandas==2.2.3->-r /workspace/work/CO_PySpark_Project/requirements.txt (line 1))
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting pytz>=2020.1 (from pandas==2.2.3->-r /workspace/work/CO_PySpark_Project/requirements.txt (line 1))
+  Downloading pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+Collecting tzdata>=2022.7 (from pandas==2.2.3->-r /workspace/work/CO_PySpark_Project/requirements.txt (line 1))
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting et-xmlfile (from openpyxl==3.1.5->-r /workspace/work/CO_PySpark_Project/requirements.txt (line 3))
+  Downloading et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)
+Collecting py4j==0.10.9.9 (from pyspark==4.0.1->-r requirements-spark.txt (line 3))
+  Downloading py4j-0.10.9.9-py2.py3-none-any.whl.metadata (1.3 kB)
+Downloading pandas-2.2.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (12.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.7/12.7 MB 16.5 MB/s eta 0:00:00
+Downloading numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.6/16.6 MB 21.4 MB/s eta 0:00:00
+Downloading openpyxl-3.1.5-py2.py3-none-any.whl (250 kB)
+Downloading py4j-0.10.9.9-py2.py3-none-any.whl (203 kB)
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Downloading et_xmlfile-2.0.0-py3-none-any.whl (18 kB)
+Building wheels for collected packages: pyspark
+  Building wheel for pyspark (pyproject.toml): started
+  Building wheel for pyspark (pyproject.toml): finished with status 'done'
+  Created wheel for pyspark: filename=pyspark-4.0.1-py2.py3-none-any.whl size=434813857 sha256=1ae995c4dc6a805b6fd122556a309ecf650ec166da25d7be348b8f4122b67219
+  Stored in directory: /tmp/pip-ephem-wheel-cache-db_cvefr/wheels/31/9f/68/f89fb34ccd886909be7d0e390eaaf97f21efdf540c0ee8dbcd
+Successfully built pyspark
+Installing collected packages: pytz, py4j, tzdata, pyspark, numpy, et-xmlfile, python-dateutil, openpyxl, pandas
+Successfully installed et-xmlfile-2.0.0 numpy-2.3.5 openpyxl-3.1.5 pandas-2.2.3 py4j-0.10.9.9 pyspark-4.0.1 python-dateutil-4.0.0 pytz-2026.6 tzdata-2026.6
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: python -m pip install --upgrade pip

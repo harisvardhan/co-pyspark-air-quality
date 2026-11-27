@@ -1,0 +1,16 @@
+{
+  "aggregationDepth": 2,
+  "elasticNetParam": 0.0,
+  "epsilon": 1.35,
+  "featuresCol": "features",
+  "fitIntercept": true,
+  "labelCol": "co_gt",
+  "loss": "squaredError",
+  "maxBlockSizeInMB": 0.0,
+  "maxIter": 100,
+  "predictionCol": "prediction",
+  "regParam": 0.01,
+  "solver": "auto",
+  "standardization": false,
+  "tol": 1e-06
+}

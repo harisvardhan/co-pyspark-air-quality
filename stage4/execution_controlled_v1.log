@@ -1,0 +1,77 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/12 04:26:31 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+{"event": "protocol_frozen", "utc": "2026-11-12T04:26:43.807763+00:00", "config_sha256": "789b5d96e3434d58ba2a6295ce4d7e88f842a9d5296ea0c47e957c4e37644f4f", "memberships_sha256": "16c8ae38f9e8f627621a486794cd2c720bcd0e519699f76690f6ef142ab7e105"}
+{"event": "candidate_started", "utc": "2026-11-12T04:26:46.854268+00:00", "policy": "random", "candidate": "G0"}
+26/11/12 04:26:48 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+{"event": "candidate_completed", "utc": "2026-11-12T04:27:05.406388+00:00", "policy": "random", "candidate": "G0", "validation_rmse": 0.46739487148257725, "runtime_seconds": 18.551406631000646}
+{"event": "candidate_started", "utc": "2026-11-12T04:27:05.406576+00:00", "policy": "random", "candidate": "G1"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:27:14.082336+00:00", "policy": "random", "candidate": "G1", "validation_rmse": 0.5047507865303453, "runtime_seconds": 8.674635078999927}
+{"event": "candidate_started", "utc": "2026-11-12T04:27:14.082679+00:00", "policy": "random", "candidate": "G2"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:27:37.556980+00:00", "policy": "random", "candidate": "G2", "validation_rmse": 0.4381210916304311, "runtime_seconds": 23.4732180230003}
+{"event": "candidate_started", "utc": "2026-11-12T04:27:37.557304+00:00", "policy": "random", "candidate": "G3"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:28:01.445241+00:00", "policy": "random", "candidate": "G3", "validation_rmse": 0.4547187157967666, "runtime_seconds": 23.88671781300036}
+{"event": "candidate_started", "utc": "2026-11-12T04:28:01.445705+00:00", "policy": "random", "candidate": "G4"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:28:10.194134+00:00", "policy": "random", "candidate": "G4", "validation_rmse": 0.46423564085682045, "runtime_seconds": 8.747624883000753}
+{"event": "candidate_started", "utc": "2026-11-12T04:28:10.194437+00:00", "policy": "random", "candidate": "G5"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:28:18.808962+00:00", "policy": "random", "candidate": "G5", "validation_rmse": 0.47734676433720563, "runtime_seconds": 8.61335709299965}
+{"event": "candidate_started", "utc": "2026-11-12T04:28:18.809416+00:00", "policy": "random", "candidate": "G6"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:28:33.594047+00:00", "policy": "random", "candidate": "G6", "validation_rmse": 0.44874007762093937, "runtime_seconds": 14.782997591000822}
+{"event": "candidate_started", "utc": "2026-11-12T04:28:33.594922+00:00", "policy": "random", "candidate": "G7"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:28:54.606590+00:00", "policy": "random", "candidate": "G7", "validation_rmse": 0.4504210193360232, "runtime_seconds": 21.00967096900058}
+{"event": "candidate_started", "utc": "2026-11-12T04:28:54.607307+00:00", "policy": "random", "candidate": "L0"}
+26/11/12 04:28:54 WARN Instrumentation: [66822837] regParam is zero, which might cause numerical instability and overfitting.
+{"event": "candidate_completed", "utc": "2026-11-12T04:28:57.434850+00:00", "policy": "random", "candidate": "L0", "validation_rmse": 0.4974861044609979, "runtime_seconds": 2.825486206000278}
+{"event": "candidate_started", "utc": "2026-11-12T04:28:57.435449+00:00", "policy": "random", "candidate": "L1"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:28:59.724688+00:00", "policy": "random", "candidate": "L1", "validation_rmse": 0.49567150845417757, "runtime_seconds": 2.2873837589995674}
+{"event": "candidate_started", "utc": "2026-11-12T04:28:59.725407+00:00", "policy": "random", "candidate": "L2"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:29:01.855477+00:00", "policy": "random", "candidate": "L2", "validation_rmse": 0.49372041717934495, "runtime_seconds": 2.1284285210003873}
+{"event": "candidate_started", "utc": "2026-11-12T04:29:01.855909+00:00", "policy": "random", "candidate": "L3"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:29:03.819716+00:00", "policy": "random", "candidate": "L3", "validation_rmse": 0.5171581528137773, "runtime_seconds": 1.9619080550000945}
+{"event": "candidate_started", "utc": "2026-11-12T04:29:03.820132+00:00", "policy": "random", "candidate": "L4"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:29:05.900173+00:00", "policy": "random", "candidate": "L4", "validation_rmse": 0.7125299394239211, "runtime_seconds": 2.078250451000713}
+{"event": "candidate_started", "utc": "2026-11-12T04:29:05.900603+00:00", "policy": "random", "candidate": "L5"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:29:09.136604+00:00", "policy": "random", "candidate": "L5", "validation_rmse": 0.49422723412763875, "runtime_seconds": 3.2345733540005313}
+{"event": "candidate_started", "utc": "2026-11-12T04:29:11.434758+00:00", "policy": "chronological", "candidate": "G0"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:29:27.782817+00:00", "policy": "chronological", "candidate": "G0", "validation_rmse": 0.7093398479295878, "runtime_seconds": 16.346118567000303}
+{"event": "candidate_started", "utc": "2026-11-12T04:29:27.783807+00:00", "policy": "chronological", "candidate": "G1"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:29:40.643979+00:00", "policy": "chronological", "candidate": "G1", "validation_rmse": 0.7062719206591953, "runtime_seconds": 12.857626680000976}
+{"event": "candidate_started", "utc": "2026-11-12T04:29:40.644500+00:00", "policy": "chronological", "candidate": "G2"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:30:21.856796+00:00", "policy": "chronological", "candidate": "G2", "validation_rmse": 0.7223401551400556, "runtime_seconds": 41.21038244400006}
+{"event": "candidate_started", "utc": "2026-11-12T04:30:21.857365+00:00", "policy": "chronological", "candidate": "G3"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:31:04.670927+00:00", "policy": "chronological", "candidate": "G3", "validation_rmse": 0.7033784817896204, "runtime_seconds": 42.811490602998674}
+{"event": "candidate_started", "utc": "2026-11-12T04:31:04.671560+00:00", "policy": "chronological", "candidate": "G4"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:31:23.437605+00:00", "policy": "chronological", "candidate": "G4", "validation_rmse": 0.7007842894972383, "runtime_seconds": 18.7637779279994}
+{"event": "candidate_started", "utc": "2026-11-12T04:31:23.438315+00:00", "policy": "chronological", "candidate": "G5"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:31:37.112267+00:00", "policy": "chronological", "candidate": "G5", "validation_rmse": 0.7282486126377165, "runtime_seconds": 13.670255171999088}
+{"event": "candidate_started", "utc": "2026-11-12T04:31:37.113298+00:00", "policy": "chronological", "candidate": "G6"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:32:02.421829+00:00", "policy": "chronological", "candidate": "G6", "validation_rmse": 0.6956177204334651, "runtime_seconds": 25.30648317000123}
+{"event": "candidate_started", "utc": "2026-11-12T04:32:02.422492+00:00", "policy": "chronological", "candidate": "G7"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:32:42.816694+00:00", "policy": "chronological", "candidate": "G7", "validation_rmse": 0.6864595254035076, "runtime_seconds": 40.391201249000005}
+{"event": "candidate_started", "utc": "2026-11-12T04:32:42.817683+00:00", "policy": "chronological", "candidate": "L0"}
+26/11/12 04:32:43 WARN Instrumentation: [72ffb663] regParam is zero, which might cause numerical instability and overfitting.
+26/11/12 04:32:44 WARN Instrumentation: [aa7c19d5] regParam is zero, which might cause numerical instability and overfitting.
+{"event": "candidate_completed", "utc": "2026-11-12T04:32:45.794148+00:00", "policy": "chronological", "candidate": "L0", "validation_rmse": 0.6173031422245525, "runtime_seconds": 2.974002920998828}
+{"event": "candidate_started", "utc": "2026-11-12T04:32:45.795132+00:00", "policy": "chronological", "candidate": "L1"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:32:48.542852+00:00", "policy": "chronological", "candidate": "L1", "validation_rmse": 0.601077603225882, "runtime_seconds": 2.744038347998867}
+{"event": "candidate_started", "utc": "2026-11-12T04:32:48.543629+00:00", "policy": "chronological", "candidate": "L2"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:32:51.269391+00:00", "policy": "chronological", "candidate": "L2", "validation_rmse": 0.5955690002542506, "runtime_seconds": 2.7227998429989384}
+{"event": "candidate_started", "utc": "2026-11-12T04:32:51.270069+00:00", "policy": "chronological", "candidate": "L3"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:32:53.989007+00:00", "policy": "chronological", "candidate": "L3", "validation_rmse": 0.6346870353123573, "runtime_seconds": 2.7167027199993754}
+{"event": "candidate_started", "utc": "2026-11-12T04:32:53.989379+00:00", "policy": "chronological", "candidate": "L4"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:32:57.030532+00:00", "policy": "chronological", "candidate": "L4", "validation_rmse": 0.8694871271508687, "runtime_seconds": 3.0370662630011793}
+{"event": "candidate_started", "utc": "2026-11-12T04:32:57.031045+00:00", "policy": "chronological", "candidate": "L5"}
+{"event": "candidate_completed", "utc": "2026-11-12T04:33:00.043696+00:00", "policy": "chronological", "candidate": "L5", "validation_rmse": 0.5957573771865818, "runtime_seconds": 3.009396081999512}
+{"event": "all_selections_locked", "utc": "2026-11-12T04:33:00.046996+00:00", "choices": ["random:G2", "random:L2", "chronological:G7", "chronological:L2"]}
+{"event": "final_fit_started", "utc": "2026-11-12T04:33:00.054446+00:00", "policy": "random", "candidate": "G2"}
+{"event": "final_evaluated", "utc": "2026-11-12T04:33:21.815590+00:00", "policy": "random", "candidate": "G2", "r2": 0.9193563319575113, "rmse": 0.40052377035588715, "delta_rmse": -0.026693198430631837}
+{"event": "final_fit_started", "utc": "2026-11-12T04:33:21.830505+00:00", "policy": "random", "candidate": "L2"}
+{"event": "final_evaluated", "utc": "2026-11-12T04:33:24.194824+00:00", "policy": "random", "candidate": "L2", "r2": 0.9168632515948758, "rmse": 0.406667697168591, "delta_rmse": 0.01305770711338533}
+{"event": "final_fit_started", "utc": "2026-11-12T04:33:24.205472+00:00", "policy": "chronological", "candidate": "G7"}
+26/11/12 04:33:31 WARN BlockManager: Asked to remove block broadcast_15435, which does not exist
+{"event": "final_evaluated", "utc": "2026-11-12T04:33:44.914729+00:00", "policy": "chronological", "candidate": "G7", "r2": 0.8430908546804168, "rmse": 0.5181196730348805, "delta_rmse": -0.012644819503829008}
+{"event": "final_fit_started", "utc": "2026-11-12T04:33:44.940367+00:00", "policy": "chronological", "candidate": "L2"}
+{"event": "final_evaluated", "utc": "2026-11-12T04:33:47.157465+00:00", "policy": "chronological", "candidate": "L2", "r2": 0.8836185438343535, "rmse": 0.44621878338748056, "delta_rmse": 0.006269915682057481}
+{"event": "completed", "utc": "2026-11-12T04:33:47.210030+00:00", "total_seconds": 438.54657838300045}

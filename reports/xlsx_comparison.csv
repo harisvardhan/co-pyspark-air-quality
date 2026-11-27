@@ -1,0 +1,14 @@
+column,comparable_values,differing_values_at_1e_minus_9,max_absolute_difference,sentinel_mask_disagreements
+CO(GT),7674,0,0,0
+PT08.S1(CO),8991,6777,0.5,0
+NMHC(GT),914,0,0,0
+C6H6(GT),8991,8991,0.04998924981,0
+PT08.S2(NMHC),8991,6735,0.5,0
+NOx(GT),7718,1964,0.5,0
+PT08.S3(NOx),8991,6738,0.5,0
+NO2(GT),7715,1976,0.5,0
+PT08.S4(NO2),8991,6685,0.5,0
+PT08.S5(O3),8991,6686,0.5,0
+T,8991,8667,0.05,0
+RH,8991,8682,0.05,0
+AH,8991,8991,4.998624582e-05,0

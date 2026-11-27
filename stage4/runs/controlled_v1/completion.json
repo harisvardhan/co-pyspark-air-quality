@@ -1,0 +1,11 @@
+{
+  "candidates_evaluated": 28,
+  "preservation": {
+    "verified_unchanged_files": 428
+  },
+  "selected_final_fits": 4,
+  "status": "success",
+  "test_used_for_selection": false,
+  "total_seconds": 438.49598273300035,
+  "validation_fits": 42
+}

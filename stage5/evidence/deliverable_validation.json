@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "report_pages": 18,
+  "presentation_slides": 15,
+  "slides_with_speaker_notes": 15,
+  "viva_questions": 40,
+  "report_figures": 4,
+  "report_tables": 13,
+  "saved_model_demo_predictions_matched": 5,
+  "training_performed": false,
+  "visual_review": "All 18 report pages and 15 slides reviewed as rendered montages; equation page checked separately.",
+  "document_package_versions": {
+    "python-docx": "1.2.0",
+    "python-pptx": "1.0.2",
+    "pypdf": "6.10.0",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "Pillow": "13.0.0"
+  }
+}

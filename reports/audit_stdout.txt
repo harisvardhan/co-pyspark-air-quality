@@ -1,0 +1,76 @@
+{
+  "counts": {
+    "raw_rows": 9471,
+    "raw_columns": 17,
+    "empty_rows": 114,
+    "empty_columns": [
+      "Unnamed: 15",
+      "Unnamed: 16"
+    ],
+    "observations": 9357,
+    "meaningful_columns_including_date_time_and_target": 15,
+    "uci_claimed_instances": 9358,
+    "uci_claimed_features": 15,
+    "missing_co_targets": 1683,
+    "valid_co_targets": 7674,
+    "baseline_predictor_exclusions_after_target_filter": 733
+  },
+  "cohorts": {
+    "baseline": {
+      "rows": 6941,
+      "predictors_without_hour": [
+        "pt08_s1_co",
+        "c6h6_gt",
+        "pt08_s2_nmhc",
+        "nox_gt",
+        "pt08_s3_nox",
+        "no2_gt",
+        "pt08_s4_no2",
+        "pt08_s5_o3",
+        "temperature",
+        "relative_humidity",
+        "absolute_humidity"
+      ],
+      "predictors_with_hour": [
+        "pt08_s1_co",
+        "c6h6_gt",
+        "pt08_s2_nmhc",
+        "nox_gt",
+        "pt08_s3_nox",
+        "no2_gt",
+        "pt08_s4_no2",
+        "pt08_s5_o3",
+        "temperature",
+        "relative_humidity",
+        "absolute_humidity",
+        "hour"
+      ],
+      "zero_targets": 0
+    },
+    "sensor_only": {
+      "rows": 7344,
+      "predictors_without_hour": [
+        "pt08_s1_co",
+        "pt08_s2_nmhc",
+        "pt08_s3_nox",
+        "pt08_s4_no2",
+        "pt08_s5_o3",
+        "temperature",
+        "relative_humidity",
+        "absolute_humidity"
+      ],
+      "predictors_with_hour": [
+        "pt08_s1_co",
+        "pt08_s2_nmhc",
+        "pt08_s3_nox",
+        "pt08_s4_no2",
+        "pt08_s5_o3",
+        "temperature",
+        "relative_humidity",
+        "absolute_humidity",
+        "hour"
+      ],
+      "zero_targets": 0
+    }
+  }
+}

@@ -1,0 +1,10 @@
+Executing stage2-01
+pandas 2.2.3
+numpy 2.3.5
+openpyxl 3.1.5
+Executing stage2-02
+Traceback (most recent call last):
+  File "/workspace/work/validate_notebook.py", line 11, in <module>
+    exec(compile(source,cell['id'],'exec'),scope)
+  File "stage2-02", line 11, in <module>
+RuntimeError: Existing file differs: CO_PySpark_Project/stage2_audit.py. Use a fresh working folder to preserve your edits.

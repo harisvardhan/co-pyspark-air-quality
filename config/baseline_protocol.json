@@ -1,0 +1,205 @@
+{
+  "protocol_version": "stage2-v1.0",
+  "status": "PROVISIONAL experimental choices, frozen as version 1.0 for review and reproducibility",
+  "task": "same-time CO estimation; forecast horizon zero",
+  "target": "co_gt",
+  "target_unit": "mg/m^3",
+  "features": [
+    "pt08_s1_co",
+    "c6h6_gt",
+    "pt08_s2_nmhc",
+    "nox_gt",
+    "pt08_s3_nox",
+    "no2_gt",
+    "pt08_s4_no2",
+    "pt08_s5_o3",
+    "temperature",
+    "relative_humidity",
+    "absolute_humidity"
+  ],
+  "sensor_features": [
+    "pt08_s1_co",
+    "pt08_s2_nmhc",
+    "pt08_s3_nox",
+    "pt08_s4_no2",
+    "pt08_s5_o3",
+    "temperature",
+    "relative_humidity",
+    "absolute_humidity"
+  ],
+  "optional_feature": "hour",
+  "excluded": [
+    "Date",
+    "Time",
+    "NMHC(GT)",
+    "Unnamed: 15",
+    "Unnamed: 16"
+  ],
+  "selection_rationale": "Use all non-sparse numeric predictors except target. Printed equation is not a definitive feature list. Sensor cohort excludes all reference-analyzer pollutant covariates.",
+  "missing_policy": "Replace numeric -200 with null. Delete rows missing target or any selected predictor. No imputation. Use identical rows with/without Hour.",
+  "seed": 42,
+  "train_fraction": 0.8,
+  "train_size_rule": "floor(4*N/5)",
+  "random_split": "Sort ascending SHA256(UTF8(str(seed) + | + timestamp formatted YYYY-MM-DDTHH:MM:SS)); first floor(4*N/5) train. Tie-break source_row.",
+  "chronological_split": "Sort timestamp ascending; earliest floor(4*N/5) train, remainder test; zero embargo for same-time estimation with no lags.",
+  "scaler": {
+    "stage": "3; not fitted in Stage 2",
+    "class": "pyspark.ml.feature.MinMaxScaler",
+    "min": 0.0,
+    "max": 1.0,
+    "fit_scope": "training partition only; refit inside every validation fold",
+    "target_scaled": false,
+    "hour_scaled_when_included": true
+  },
+  "metrics": {
+    "primary": [
+      "r2",
+      "rmse",
+      "mae"
+    ],
+    "compatibility": [
+      "mape_pct"
+    ],
+    "mape_rule": "100*mean(abs((y-pred)/y)) over nonzero y only; report excluded-zero count. No epsilon substitution.",
+    "constant_target_r2": "Report undefined/null rather than force finite score.",
+    "prediction_clipping": false
+  },
+  "paper": {
+    "doi": "10.67065/f1nggh35",
+    "pdf_url": "https://aaireview.org/index.php/aair/article/download/4/4",
+    "reported_best_r2": 0.921,
+    "verified": "Text of publisher PDF sections 3.2-3.4 and Table 1 checked; appendix graphics not used to infer settings.",
+    "unknown": [
+      "complete predictors",
+      "critical-attribute deletion scope",
+      "cleaned row count",
+      "split mode and seed",
+      "normalizer type and fitting scope",
+      "learner hyperparameters",
+      "KNIME/node versions"
+    ]
+  },
+  "stage3_runtime_plan": {
+    "status": "planned, not installed or tested in Stage 2",
+    "python": "3.12",
+    "java": "21",
+    "pyspark": "4.0.1",
+    "master": "local[2]",
+    "driver_memory": "2g",
+    "spark.sql.shuffle.partitions": "4",
+    "timestamp_type": "TIMESTAMP_NTZ"
+  },
+  "model_parameters_planned": {
+    "LinearRegression": {
+      "maxIter": 100,
+      "regParam": 0.0,
+      "elasticNetParam": 0.0,
+      "fitIntercept": true,
+      "standardization": false,
+      "tol": 1e-06,
+      "solver": "auto",
+      "loss": "squaredError"
+    },
+    "DecisionTreeRegressor": {
+      "maxDepth": 5,
+      "maxBins": 32,
+      "minInstancesPerNode": 1,
+      "minInfoGain": 0.0,
+      "impurity": "variance",
+      "seed": 42
+    },
+    "RandomForestRegressor": {
+      "numTrees": 20,
+      "maxDepth": 5,
+      "maxBins": 32,
+      "minInstancesPerNode": 1,
+      "minInfoGain": 0.0,
+      "impurity": "variance",
+      "subsamplingRate": 1.0,
+      "featureSubsetStrategy": "onethird",
+      "bootstrap": true,
+      "seed": 42
+    },
+    "GBTRegressor": {
+      "maxIter": 20,
+      "maxDepth": 5,
+      "maxBins": 32,
+      "minInstancesPerNode": 1,
+      "minInfoGain": 0.0,
+      "stepSize": 0.1,
+      "subsamplingRate": 1.0,
+      "featureSubsetStrategy": "all",
+      "lossType": "squared",
+      "seed": 42
+    }
+  },
+  "parameter_note": "These are explicit project baseline choices, not claimed KNIME defaults. Stage 3 must persist extractParamMap including all remaining Spark defaults; changing statistical settings requires a new protocol version.",
+  "experiments": [
+    {
+      "id": "E1",
+      "model": "LinearRegression",
+      "hour": false,
+      "paper": {
+        "r2": 0.888,
+        "mae": 0.326,
+        "rmse": 0.495,
+        "mape_pct": 26.3
+      }
+    },
+    {
+      "id": "E2",
+      "model": "LinearRegression",
+      "hour": true,
+      "paper": {
+        "r2": 0.889,
+        "mae": 0.326,
+        "rmse": 0.484,
+        "mape_pct": 24.6
+      }
+    },
+    {
+      "id": "E3",
+      "model": "DecisionTreeRegressor",
+      "hour": false,
+      "paper": {
+        "r2": -1.87,
+        "mae": 2.07,
+        "rmse": 2.47,
+        "mape_pct": 94.8
+      }
+    },
+    {
+      "id": "E4",
+      "model": "RandomForestRegressor",
+      "hour": false,
+      "paper": {
+        "r2": -1.56,
+        "mae": 1.97,
+        "rmse": 2.36,
+        "mape_pct": 90.2
+      }
+    },
+    {
+      "id": "E5",
+      "model": "RandomForestRegressor",
+      "hour": true,
+      "paper": {
+        "r2": -1.66,
+        "mae": 1.99,
+        "rmse": 2.37,
+        "mape_pct": 90.1
+      }
+    },
+    {
+      "id": "E6",
+      "model": "GBTRegressor",
+      "hour": true,
+      "paper": {
+        "r2": 0.921,
+        "mae": 0.254,
+        "rmse": 0.407,
+        "mape_pct": 19.3
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "class": "VectorAssembler",
+    "params": {
+      "handleInvalid": "error",
+      "inputCols": [
+        "pt08_s1_co",
+        "c6h6_gt",
+        "pt08_s2_nmhc",
+        "nox_gt",
+        "pt08_s3_nox",
+        "no2_gt",
+        "pt08_s4_no2",
+        "pt08_s5_o3",
+        "temperature",
+        "relative_humidity",
+        "absolute_humidity",
+        "hour"
+      ],
+      "outputCol": "raw_features"
+    }
+  },
+  {
+    "class": "MinMaxScalerModel",
+    "params": {
+      "inputCol": "raw_features",
+      "max": 1.0,
+      "min": 0.0,
+      "outputCol": "features"
+    }
+  },
+  {
+    "class": "GBTRegressionModel",
+    "params": {
+      "cacheNodeIds": false,
+      "checkpointInterval": 10,
+      "featureSubsetStrategy": "all",
+      "featuresCol": "features",
+      "impurity": "variance",
+      "labelCol": "co_gt",
+      "leafCol": "",
+      "lossType": "squared",
+      "maxBins": 32,
+      "maxDepth": 5,
+      "maxIter": 20,
+      "maxMemoryInMB": 256,
+      "minInfoGain": 0.0,
+      "minInstancesPerNode": 1,
+      "minWeightFractionPerNode": 0.0,
+      "predictionCol": "prediction",
+      "seed": 42,
+      "stepSize": 0.1,
+      "subsamplingRate": 1.0,
+      "validationTol": 0.01
+    }
+  }
+]

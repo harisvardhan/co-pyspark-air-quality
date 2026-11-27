@@ -1,0 +1,291 @@
+{
+  "candidate_budget": {
+    "GBT": 8,
+    "LR": 6,
+    "selected_final_fits": 4,
+    "validation_fits": 42
+  },
+  "candidates": [
+    {
+      "candidate_id": "G0",
+      "model": "GBTRegressor",
+      "parameters": {
+        "featureSubsetStrategy": "all",
+        "lossType": "squared",
+        "maxBins": 32,
+        "maxDepth": 5,
+        "maxIter": 20,
+        "minInfoGain": 0.0,
+        "minInstancesPerNode": 1,
+        "seed": 42,
+        "stepSize": 0.1,
+        "subsamplingRate": 1.0
+      },
+      "rationale": "unchanged Stage 3 control",
+      "stage3_control": true,
+      "tie_order": 0
+    },
+    {
+      "candidate_id": "G1",
+      "model": "GBTRegressor",
+      "parameters": {
+        "featureSubsetStrategy": "all",
+        "lossType": "squared",
+        "maxBins": 32,
+        "maxDepth": 3,
+        "maxIter": 20,
+        "minInfoGain": 0.0,
+        "minInstancesPerNode": 1,
+        "seed": 42,
+        "stepSize": 0.1,
+        "subsamplingRate": 1.0
+      },
+      "rationale": "shallower trees to limit variance",
+      "stage3_control": false,
+      "tie_order": 1
+    },
+    {
+      "candidate_id": "G2",
+      "model": "GBTRegressor",
+      "parameters": {
+        "featureSubsetStrategy": "all",
+        "lossType": "squared",
+        "maxBins": 32,
+        "maxDepth": 5,
+        "maxIter": 60,
+        "minInfoGain": 0.0,
+        "minInstancesPerNode": 1,
+        "seed": 42,
+        "stepSize": 0.1,
+        "subsamplingRate": 1.0
+      },
+      "rationale": "more boosting rounds",
+      "stage3_control": false,
+      "tie_order": 2
+    },
+    {
+      "candidate_id": "G3",
+      "model": "GBTRegressor",
+      "parameters": {
+        "featureSubsetStrategy": "all",
+        "lossType": "squared",
+        "maxBins": 32,
+        "maxDepth": 5,
+        "maxIter": 60,
+        "minInfoGain": 0.0,
+        "minInstancesPerNode": 1,
+        "seed": 42,
+        "stepSize": 0.05,
+        "subsamplingRate": 1.0
+      },
+      "rationale": "slower learning with more rounds",
+      "stage3_control": false,
+      "tie_order": 3
+    },
+    {
+      "candidate_id": "G4",
+      "model": "GBTRegressor",
+      "parameters": {
+        "featureSubsetStrategy": "all",
+        "lossType": "squared",
+        "maxBins": 64,
+        "maxDepth": 5,
+        "maxIter": 20,
+        "minInfoGain": 0.0,
+        "minInstancesPerNode": 1,
+        "seed": 42,
+        "stepSize": 0.1,
+        "subsamplingRate": 1.0
+      },
+      "rationale": "finer split resolution",
+      "stage3_control": false,
+      "tie_order": 4
+    },
+    {
+      "candidate_id": "G5",
+      "model": "GBTRegressor",
+      "parameters": {
+        "featureSubsetStrategy": "all",
+        "lossType": "squared",
+        "maxBins": 32,
+        "maxDepth": 5,
+        "maxIter": 20,
+        "minInfoGain": 0.0,
+        "minInstancesPerNode": 10,
+        "seed": 42,
+        "stepSize": 0.1,
+        "subsamplingRate": 1.0
+      },
+      "rationale": "larger leaves",
+      "stage3_control": false,
+      "tie_order": 5
+    },
+    {
+      "candidate_id": "G6",
+      "model": "GBTRegressor",
+      "parameters": {
+        "featureSubsetStrategy": "all",
+        "lossType": "squared",
+        "maxBins": 64,
+        "maxDepth": 3,
+        "maxIter": 60,
+        "minInfoGain": 0.0,
+        "minInstancesPerNode": 5,
+        "seed": 42,
+        "stepSize": 0.1,
+        "subsamplingRate": 1.0
+      },
+      "rationale": "modest combined shallow-tree configuration",
+      "stage3_control": false,
+      "tie_order": 6
+    },
+    {
+      "candidate_id": "G7",
+      "model": "GBTRegressor",
+      "parameters": {
+        "featureSubsetStrategy": "all",
+        "lossType": "squared",
+        "maxBins": 64,
+        "maxDepth": 5,
+        "maxIter": 60,
+        "minInfoGain": 0.0,
+        "minInstancesPerNode": 5,
+        "seed": 42,
+        "stepSize": 0.05,
+        "subsamplingRate": 1.0
+      },
+      "rationale": "modest combined shrinkage configuration",
+      "stage3_control": false,
+      "tie_order": 7
+    },
+    {
+      "candidate_id": "L0",
+      "model": "LinearRegression",
+      "parameters": {
+        "elasticNetParam": 0.0,
+        "fitIntercept": true,
+        "loss": "squaredError",
+        "maxIter": 100,
+        "regParam": 0.0,
+        "solver": "auto",
+        "standardization": false,
+        "tol": 1e-06
+      },
+      "rationale": "unchanged Stage 3 control",
+      "stage3_control": true,
+      "tie_order": 0
+    },
+    {
+      "candidate_id": "L1",
+      "model": "LinearRegression",
+      "parameters": {
+        "elasticNetParam": 0.0,
+        "fitIntercept": true,
+        "loss": "squaredError",
+        "maxIter": 100,
+        "regParam": 0.0001,
+        "solver": "auto",
+        "standardization": false,
+        "tol": 1e-06
+      },
+      "rationale": "weak ridge penalty",
+      "stage3_control": false,
+      "tie_order": 1
+    },
+    {
+      "candidate_id": "L2",
+      "model": "LinearRegression",
+      "parameters": {
+        "elasticNetParam": 0.0,
+        "fitIntercept": true,
+        "loss": "squaredError",
+        "maxIter": 100,
+        "regParam": 0.001,
+        "solver": "auto",
+        "standardization": false,
+        "tol": 1e-06
+      },
+      "rationale": "small ridge penalty",
+      "stage3_control": false,
+      "tie_order": 2
+    },
+    {
+      "candidate_id": "L3",
+      "model": "LinearRegression",
+      "parameters": {
+        "elasticNetParam": 0.0,
+        "fitIntercept": true,
+        "loss": "squaredError",
+        "maxIter": 100,
+        "regParam": 0.01,
+        "solver": "auto",
+        "standardization": false,
+        "tol": 1e-06
+      },
+      "rationale": "moderate ridge penalty",
+      "stage3_control": false,
+      "tie_order": 3
+    },
+    {
+      "candidate_id": "L4",
+      "model": "LinearRegression",
+      "parameters": {
+        "elasticNetParam": 0.0,
+        "fitIntercept": true,
+        "loss": "squaredError",
+        "maxIter": 100,
+        "regParam": 0.1,
+        "solver": "auto",
+        "standardization": false,
+        "tol": 1e-06
+      },
+      "rationale": "stronger ridge penalty",
+      "stage3_control": false,
+      "tie_order": 4
+    },
+    {
+      "candidate_id": "L5",
+      "model": "LinearRegression",
+      "parameters": {
+        "elasticNetParam": 0.5,
+        "fitIntercept": true,
+        "loss": "squaredError",
+        "maxIter": 100,
+        "regParam": 0.001,
+        "solver": "auto",
+        "standardization": false,
+        "tol": 1e-06
+      },
+      "rationale": "small mixed L1/L2 penalty",
+      "stage3_control": false,
+      "tie_order": 5
+    }
+  ],
+  "chronological_validation": "Two expanding windows within outer chronological train: [0,floor(.6*N)) -> [floor(.6*N),floor(.8*N)); [0,floor(.8*N)) -> [floor(.8*N),N). Timestamp order; no future training rows.",
+  "classification": "matched hyperparameter-only optimization; provisional paper features unchanged",
+  "feature_transformations": "None; retain exact 12 predictors and train-only MinMaxScaler, target unscaled.",
+  "features": [
+    "pt08_s1_co",
+    "c6h6_gt",
+    "pt08_s2_nmhc",
+    "nox_gt",
+    "pt08_s3_nox",
+    "no2_gt",
+    "pt08_s4_no2",
+    "pt08_s5_o3",
+    "temperature",
+    "relative_humidity",
+    "absolute_humidity",
+    "hour"
+  ],
+  "frozen_at_utc": "2026-11-12T04:24:44.056198+00:00",
+  "practical_change_rule": "At least 1% relative test RMSE reduction is a descriptive threshold, not a scientific/domain or significance threshold. No inferential claims.",
+  "random_validation": "Outer random training rows ranked by SHA256(1042|source_row); first floor(0.8*N) inner train, remaining inner validation. No target used.",
+  "seed": 42,
+  "selection": "Minimum pooled validation RMSE within family/policy. If absolute difference <= 1e-12, choose smaller tie_order. Include unchanged baseline. No test metrics accessible to selection function.",
+  "stage2_protocol_sha256": "31bd557cacf2ab3e8588393ee835837700c991fc17065641eee07f2898bd1c25",
+  "stage3_config_sha256": "8ad370f0d0e8e3077df62e693e438ecbe3c1eb6e5944248c11cc570cef0f9d63",
+  "test_exposure": "Stage 3 test scores already inspected; final comparisons are not completely blind. No tuning to Stage 4 test results.",
+  "validation_seed": 1042,
+  "version": "stage4-v1.0"
+}

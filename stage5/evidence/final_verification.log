@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "user_summary_matches": true,
+  "prior_artifacts_unchanged": 690,
+  "held_out_result_sets_recomputed": 16,
+  "candidate_validation_sets_recomputed": 28,
+  "fitted_pipeline_metadata_verified": 16,
+  "all_scaler_ranges_verified": true,
+  "frozen_membership_verified": true,
+  "selection_lock_order_verified": true,
+  "source_paper_hash_verified": true,
+  "training_or_tuning_performed": false,
+  "serious_inconsistencies_found": [],
+  "limitations": [
+    "Provisional paper predictors/settings",
+    "Contemporaneous estimation, not future forecasting",
+    "Previously inspected test sets",
+    "No uncertainty analysis or cluster scalability benchmark"
+  ]
+}

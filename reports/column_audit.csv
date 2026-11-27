@@ -1,0 +1,18 @@
+column,prepared_name,parsed_dtype,description,unit,role,ordinary_nulls_raw,ordinary_nulls_observations,sentinel_minus200,missing_observations,missing_pct_observations,valid_observations,minimum_valid,maximum_valid
+Date,,object,Observation date,not specified,excluded,114,0,0,0,0,9357,,
+Time,,object,Observation time,not specified,excluded,114,0,0,0,0,9357,,
+CO(GT),co_gt,float64,True hourly averaged concentration CO in mg/m^3  (reference analyzer),mg/m^3,target,114,0,1683,1683,17.98653415,7674,0.1,11.9
+PT08.S1(CO),pt08_s1_co,float64,hourly averaged sensor response (nominally  CO targeted),not specified,feature,114,0,366,366,3.911510099,8991,647,2040
+NMHC(GT),nmhc_gt,float64,True hourly averaged overall Non Metanic HydroCarbons concentration in microg/m^3 (reference analyzer),microg/m^3,excluded,114,0,8443,8443,90.23191194,914,7,1189
+C6H6(GT),c6h6_gt,float64,True hourly averaged Benzene concentration  in microg/m^3 (reference analyzer),microg/m^3,feature,114,0,366,366,3.911510099,8991,0.1,63.7
+PT08.S2(NMHC),pt08_s2_nmhc,float64,hourly averaged sensor response (nominally NMHC targeted),not specified,feature,114,0,366,366,3.911510099,8991,383,2214
+NOx(GT),nox_gt,float64,True hourly averaged NOx concentration  in ppb (reference analyzer),ppb,feature,114,0,1639,1639,17.51629796,7718,2,1479
+PT08.S3(NOx),pt08_s3_nox,float64,hourly averaged sensor response (nominally NOx targeted),not specified,feature,114,0,366,366,3.911510099,8991,322,2683
+NO2(GT),no2_gt,float64,True hourly averaged NO2 concentration in microg/m^3 (reference analyzer),microg/m^3,feature,114,0,1642,1642,17.54835952,7715,2,340
+PT08.S4(NO2),pt08_s4_no2,float64,hourly averaged sensor response (nominally NO2 targeted),not specified,feature,114,0,366,366,3.911510099,8991,551,2775
+PT08.S5(O3),pt08_s5_o3,float64,hourly averaged sensor response (nominally O3 targeted),not specified,feature,114,0,366,366,3.911510099,8991,221,2523
+T,temperature,float64,Temperature,°C,feature,114,0,366,366,3.911510099,8991,-1.9,44.6
+RH,relative_humidity,float64,Relative Humidity,%,feature,114,0,366,366,3.911510099,8991,9.2,88.7
+AH,absolute_humidity,float64,Absolute Humidity,not specified,feature,114,0,366,366,3.911510099,8991,0.1847,2.231
+Unnamed: 15,,float64,Empty CSV export column,not specified,excluded,9471,9357,0,9357,100,0,,
+Unnamed: 16,,float64,Empty CSV export column,not specified,excluded,9471,9357,0,9357,100,0,,

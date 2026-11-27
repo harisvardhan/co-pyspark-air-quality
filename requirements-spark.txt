@@ -1,0 +1,3 @@
+# PROVISIONAL Stage 3 only; not installed or exercised in Stage 2.
+-r requirements.txt
+pyspark==4.0.1

@@ -1,0 +1,13 @@
+{
+  "research_paper.pdf": {
+    "publisher_url": "https://aaireview.org/index.php/aair/article/download/4/4",
+    "doi": "10.67065/f1nggh35",
+    "sha256": "c4c5db762b22a08e188fcba4a07f2e7dcee282c3d819f028c68b5eb6d5c53183",
+    "uploaded_copy_byte_identical": true
+  },
+  "deep_research_report.md": {
+    "source": "User-supplied research examination report",
+    "sha256": "19bda8ebe876d55fe20035e64f25227ff544dfe8159da84d9d8c7feaffddad1e",
+    "note": "Embedded citation tokens refer to an earlier research session and are not resolvable here. Paper method and result text were independently checked against the publisher PDF."
+  }
+}

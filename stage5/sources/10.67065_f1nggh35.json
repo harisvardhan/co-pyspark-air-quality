@@ -1,0 +1,218 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          20
+        ]
+      ],
+      "date-time": "2026-10-20T08:38:59Z",
+      "timestamp": 1792485539415,
+      "version": "4.5.0"
+    },
+    "reference-count": 6,
+    "publisher": "Ashraf Begum",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              7,
+              27
+            ]
+          ],
+          "date-time": "2025-07-27T00:00:00Z",
+          "timestamp": 1753574400000
+        },
+        "content-version": "unspecified",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Aust. J. Artif. Intell. Rev."
+    ],
+    "abstract": "<jats:p>Accurate prediction of air pollution is essential for mitigating its adverse effects on human\u00a0health, particularly with respect to carbon monoxide (CO) exposure. This paper presents a\u00a0machine learning\u2013based approach for forecasting CO concentration using the UCI Air Quality\u00a0dataset, which consists of hourly sensor measurements collected from an urban area in Italy.\u00a0Multiple regression models\u2014including Linear Regression, Decision Trees, Random Forest,\u00a0and Gradient Boosted Trees (GBT)\u2014were implemented and systematically evaluated. To\u00a0capture diurnal variation in pollution levels, a temporal feature (Hour) was extracted from\u00a0timestamp data and incorporated into the models. All preprocessing, feature engineering, and\u00a0model development were conducted using the KNIME Analytics Platform. Experimental\u00a0results demonstrate that GBT augmented with the Hour feature achieved the highest predictive\u00a0accuracy, with an R\u00b2 score of 0.921, while Random Forest performed poorly on this dataset. A\u00a0comparative analysis with prior studies based on Delhi air quality data highlights the dataset-\u00a0dependent nature of model performance. The findings underscore the importance of rigorous\u00a0data preprocessing and temporal feature engineering in improving air pollution prediction\u00a0accuracy.</jats:p>",
+    "DOI": "10.67065/f1nggh35",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          19
+        ]
+      ],
+      "date-time": "2026-05-19T15:53:38Z",
+      "timestamp": 1779206018000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Machine Learning\u2013Driven Carbon Monoxide Prediction: A Case Study Using the UCI Air Quality Dataset"
+    ],
+    "prefix": "10.67065",
+    "volume": "1",
+    "author": [
+      {
+        "given": "Manzur",
+        "family": "Ashraf",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Sydney International School of Technology and Commerce"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kishan",
+        "family": "Moradiya",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Sydney International School of Technology and Commerce"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "56779",
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          27
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "211",
+        "unstructured": "Sinha, P., & Singh, A. (2022). Air Quality Index Forecasting Using Machine Learning Algorithms: Case Study of Indian Cities. International Journal for Research Trends and Innovation (IJRTI), 7(7), 2278\u20132290. Retrieved from"
+      },
+      {
+        "key": "212",
+        "unstructured": "https://www.ijrti.org/papers/IJRTI2207152.pdf"
+      },
+      {
+        "key": "213",
+        "unstructured": "Air Quality Prediction and Analysis Using Machine Learning Models (Delhi Case Study), 2021/2022."
+      },
+      {
+        "key": "214",
+        "unstructured": "UCI Machine Learning Repository. (n.d.). Air Quality Data Set. Retrieved from"
+      },
+      {
+        "key": "215",
+        "unstructured": "https://archive.ics.uci.edu/ml/datasets/Air+Quality"
+      },
+      {
+        "key": "216",
+        "unstructured": "KNIME. (n.d.). KNIME Analytics Platform. Retrieved from https://www.knime.com"
+      }
+    ],
+    "container-title": [
+      "The Australian Journal of Artificial Intelligence Review"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "https://aaireview.org/index.php/aair/article/download/4/4",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://aaireview.org/index.php/aair/article/download/4/4",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          20
+        ]
+      ],
+      "date-time": "2026-10-20T07:54:18Z",
+      "timestamp": 1792482858000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://aaireview.org/index.php/aair/article/view/4"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          27
+        ]
+      ]
+    },
+    "references-count": 6,
+    "journal-issue": {
+      "issue": "1",
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            27
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.67065/f1nggh35",
+    "relation": {},
+    "ISSN": [
+      "2982-3323"
+    ],
+    "issn-type": [
+      {
+        "value": "2982-3323",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          27
+        ]
+      ]
+    }
+  }
+}

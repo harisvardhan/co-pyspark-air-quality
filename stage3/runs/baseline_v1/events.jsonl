@@ -1,0 +1,26 @@
+{"event": "validated", "frozen_memberships_verified": true, "rows": 6941, "time_utc": "2026-11-11T21:55:24.763888+00:00"}
+{"event": "fit_started", "model": "LinearRegression", "run_id": "random_E1", "time_utc": "2026-11-11T21:55:26.944089+00:00"}
+{"event": "fit_completed", "r2": 0.9204671607452066, "rmse": 0.39775569130404137, "run_id": "random_E1", "runtime_seconds": 7.945018872999981, "time_utc": "2026-11-11T21:55:34.905682+00:00"}
+{"event": "fit_started", "model": "LinearRegression", "run_id": "random_E2", "time_utc": "2026-11-11T21:55:34.907126+00:00"}
+{"event": "fit_completed", "r2": 0.9221164198741358, "rmse": 0.3936099900552057, "run_id": "random_E2", "runtime_seconds": 5.494971770999882, "time_utc": "2026-11-11T21:55:40.409144+00:00"}
+{"event": "fit_started", "model": "DecisionTreeRegressor", "run_id": "random_E3", "time_utc": "2026-11-11T21:55:40.411329+00:00"}
+{"event": "fit_completed", "r2": 0.8839079614878733, "rmse": 0.480556413554785, "run_id": "random_E3", "runtime_seconds": 6.440662452000197, "time_utc": "2026-11-11T21:55:46.859746+00:00"}
+{"event": "fit_started", "model": "RandomForestRegressor", "run_id": "random_E4", "time_utc": "2026-11-11T21:55:46.860316+00:00"}
+{"event": "fit_completed", "r2": 0.9034040754429981, "rmse": 0.43835156455642804, "run_id": "random_E4", "runtime_seconds": 4.985864915000093, "time_utc": "2026-11-11T21:55:51.850879+00:00"}
+{"event": "fit_started", "model": "RandomForestRegressor", "run_id": "random_E5", "time_utc": "2026-11-11T21:55:51.851565+00:00"}
+{"event": "fit_completed", "r2": 0.9039626145002773, "rmse": 0.4370824042766963, "run_id": "random_E5", "runtime_seconds": 4.733581221000122, "time_utc": "2026-11-11T21:55:56.589661+00:00"}
+{"event": "fit_started", "model": "GBTRegressor", "run_id": "random_E6", "time_utc": "2026-11-11T21:55:56.590072+00:00"}
+{"event": "fit_completed", "r2": 0.908249028757244, "rmse": 0.427216968786519, "run_id": "random_E6", "runtime_seconds": 9.560030463999965, "time_utc": "2026-11-11T21:56:06.153577+00:00"}
+{"event": "fit_started", "model": "LinearRegression", "run_id": "chronological_E1", "time_utc": "2026-11-11T21:56:07.201495+00:00"}
+{"event": "fit_completed", "r2": 0.8832335385825092, "rmse": 0.44695624936277245, "run_id": "chronological_E1", "runtime_seconds": 2.4141614330001175, "time_utc": "2026-11-11T21:56:09.619577+00:00"}
+{"event": "fit_started", "model": "LinearRegression", "run_id": "chronological_E2", "time_utc": "2026-11-11T21:56:09.620127+00:00"}
+{"event": "fit_completed", "r2": 0.8868661673999165, "rmse": 0.4399488677054231, "run_id": "chronological_E2", "runtime_seconds": 2.2830191989999093, "time_utc": "2026-11-11T21:56:11.906322+00:00"}
+{"event": "fit_started", "model": "DecisionTreeRegressor", "run_id": "chronological_E3", "time_utc": "2026-11-11T21:56:11.906697+00:00"}
+{"event": "fit_completed", "r2": 0.851092205647088, "rmse": 0.5047364511150711, "run_id": "chronological_E3", "runtime_seconds": 3.072121955000057, "time_utc": "2026-11-11T21:56:14.982262+00:00"}
+{"event": "fit_started", "model": "RandomForestRegressor", "run_id": "chronological_E4", "time_utc": "2026-11-11T21:56:14.983260+00:00"}
+{"event": "fit_completed", "r2": 0.8688434522415994, "rmse": 0.47369733651603546, "run_id": "chronological_E4", "runtime_seconds": 2.958461639999996, "time_utc": "2026-11-11T21:56:17.946841+00:00"}
+{"event": "fit_started", "model": "RandomForestRegressor", "run_id": "chronological_E5", "time_utc": "2026-11-11T21:56:17.947360+00:00"}
+{"event": "fit_completed", "r2": 0.8707942042333955, "rmse": 0.4701613794987993, "run_id": "chronological_E5", "runtime_seconds": 3.039176965000024, "time_utc": "2026-11-11T21:56:20.996764+00:00"}
+{"event": "fit_started", "model": "GBTRegressor", "run_id": "chronological_E6", "time_utc": "2026-11-11T21:56:20.997898+00:00"}
+{"event": "fit_completed", "r2": 0.8353385960201027, "rmse": 0.5307644925387095, "run_id": "chronological_E6", "runtime_seconds": 8.205548528999998, "time_utc": "2026-11-11T21:56:29.207503+00:00"}
+{"event": "run_completed", "model_runs": 12, "output": "/workspace/work/CO_PySpark_Project/stage3/runs/baseline_v1", "time_utc": "2026-11-11T21:56:29.227812+00:00"}

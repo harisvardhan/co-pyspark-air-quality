@@ -1,0 +1,37 @@
+{
+  "test_suites": {
+    "test_stage3.log": {
+      "tests_passed": 18,
+      "seconds": 42.772,
+      "sha256": "555709073998abc014f5abb30d7de9a2cde29a2c4d4c917eddc657c4ebe0762a"
+    },
+    "test_stage2_regression.log": {
+      "tests_passed": 13,
+      "seconds": 3.499,
+      "sha256": "678e82a9e1225f28f4df7c8ee126c7eef2d278100e4f40546c1bc1e29a2ca78a"
+    }
+  },
+  "total_tests_passed": 31,
+  "stage2_preservation": {
+    "files_verified": 39,
+    "all_unchanged": true
+  },
+  "stage2_original_zip_sha256": "fdc7317ad8459793377132f9fee6c0de95f0593a3c90794757b8b2e6c8004406",
+  "main_model_runs": 12,
+  "main_training_mean_controls": 2,
+  "test_only_random_forest_refits": 1,
+  "held_out_predictions_saved": 16668,
+  "all_model_families_trained": true,
+  "scaler_train_only_verified_all_runs": true,
+  "saved_model_reload_checks_all_four_families_passed": true,
+  "same_seed_rf_prediction_tolerance": 1e-10,
+  "hyperparameter_search_performed": false,
+  "stage4_started": false,
+  "nonfatal_warnings": [
+    "native Hadoop library unavailable; Java fallback",
+    "LR regParam=0 warning; frozen parameters retained",
+    "large plan display truncated",
+    "PySpark socket ResourceWarnings in tests"
+  ],
+  "blocking_training_or_test_failures": []
+}

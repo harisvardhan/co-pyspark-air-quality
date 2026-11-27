@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "archive": "CO_PySpark_Project_Final.zip",
+  "bytes": 9603332,
+  "sha256": "4209653265f3454b85bc3b32b91bcebd27f7fb880a2ff0a2439f887089a01b98",
+  "archive_members": 738,
+  "prior_artifacts_preserved_and_included": 690,
+  "all_member_checksums_verified": true,
+  "excluded": [
+    "virtual environments",
+    "caches",
+    "temporary Spark directories",
+    "older whole-project ZIPs",
+    "this ZIP and external packaging status"
+  ]
+}

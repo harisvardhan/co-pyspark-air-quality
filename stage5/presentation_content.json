@@ -1,0 +1,92 @@
+[
+  {
+    "slide": 1,
+    "title": "Project overview",
+    "source": "Academic project \u2022 Stages 1\u20135 \u2022 Review copy",
+    "notes": "Introduce the project as a reproducible evaluation and controlled optimization study. The prediction target is same-time reference carbon monoxide, not a future concentration. The main result is that GBT improved relative to its own frozen baselines, while validation-selected ridge regression worsened on the test sets. State that all metrics come from preserved experimental artifacts and that no models were retrained during final verification."
+  },
+  {
+    "slide": 2,
+    "title": "Research paper and reproducibility gap",
+    "source": "[1] Ashraf & Moradiya (2025), DOI 10.67065/f1nggh35",
+    "notes": "Identify Ashraf and Moradiya\u2019s 2025 KNIME study and the verified best reported result, GBT with Hour at R\u00b2 0.921. The study motivates six model variants, but does not disclose its complete feature matrix, retained row count, partition mechanism or learner settings. Explain that our project is a transparent approximation, not an exact recreation of the original KNIME state."
+  },
+  {
+    "slide": 3,
+    "title": "Official dataset: raw export versus usable observations",
+    "source": "[2] UCI Air Quality, DOI 10.24432/C59K5F; Stage 2 manifest",
+    "notes": "Describe the original UCI source, not a modified Kaggle copy. The raw CSV shape includes empty export artifacts. There are 9,357 actual hourly observations, and the proposed complete-case cohort has 6,941. Explain that CO(GT) is a reference-analyzer concentration in milligrams per cubic metre, while PT08.S1(CO) is a separate sensor response. The one-row discrepancy with UCI metadata remains documented."
+  },
+  {
+    "slide": 4,
+    "title": "Preprocessing and feature contract",
+    "source": "Stage 2 audit; config/baseline_protocol.json",
+    "notes": "Explain semicolon parsing, decimal commas and the minus-200 missing-value sentinel. Rows missing the target or selected predictors are deleted under a provisional complete-case rule. NMHC is excluded because about 90 percent is missing. The eleven predictors are chemical sensor responses, reference pollutants and weather; Hour is added only to three variants. MinMax scaling is fitted on training data and never on the full dataset."
+  },
+  {
+    "slide": 5,
+    "title": "PySpark architecture on a 12 GB laptop",
+    "source": "[8\u201310] Spark architecture and versioned documentation; environment.json",
+    "notes": "Trace the Python driver through Py4J into Spark\u2019s JVM execution. DataFrames and ML pipelines are the central abstractions. The verified setup uses Spark 4.0.1, Python 3.12 and Java 21, with local two-thread execution and a two-gibibyte JVM heap. Stress that local[2] is one machine, not two cluster nodes. This demonstrates distributed-compatible programming concepts but supplies no empirical cluster scalability result."
+  },
+  {
+    "slide": 6,
+    "title": "Four model families, six supported experiments",
+    "source": "[4\u20137,10] Algorithm foundations; verified paper experiment list",
+    "notes": "Briefly distinguish the models: linear regression fits a global additive relation; a tree partitions feature space; random forest averages randomized trees; boosting adds trees sequentially to reduce the current loss. The paper supports six variants because Hour is added to LR, RF and GBT. There is no GBT-without-Hour result here, so we cannot isolate an Hour effect for boosting."
+  },
+  {
+    "slide": 7,
+    "title": "Experimental design: freeze, validate, then test",
+    "source": "Frozen membership files; Stage 4 selection_lock.json and events.jsonl",
+    "notes": "Explain that all outer splits have 5,552 training and 1,389 test rows and are read from disk rather than redrawn. Random-split tuning uses 4,441 inner-training and 1,111 validation rows. Chronological tuning uses two expanding windows, with validation strictly after training. All four choices were locked before any Stage 4 test evaluation. Nevertheless, Stage 3 test results had already been seen, so this is not a completely blind evaluation."
+  },
+  {
+    "slide": 8,
+    "title": "Baseline results: LR + Hour leads both policies",
+    "source": "Stage 3 results.json; all scores measured on frozen held-out sets",
+    "notes": "Read the main observed baseline ranking: LR with Hour has the highest R\u00b2 in both policies. The random score is 0.922116 and the chronological score is 0.886866. The comparison is descriptive and uses different test rows for the two policies. The paper\u2019s negative tree and forest scores were not reproduced; missing original settings prevent diagnosing why. Do not describe the numerical LR score as beating the paper."
+  },
+  {
+    "slide": 9,
+    "title": "Controlled tuning: a bounded, predeclared search",
+    "source": "stage4/config.json; candidate_results.csv; no new feature-engineering arm",
+    "notes": "Explain the small search budget: eight GBT configurations, six linear configurations and unchanged controls. The search changes only hyperparameters; features, cleaning, outer memberships and preprocessing policy remain fixed. Candidate selection minimizes pooled validation RMSE within each family and policy. There are 42 validation fits and four final fits. This is not an enormous grid, and it does not tune against the outer test scores."
+  },
+  {
+    "slide": 10,
+    "title": "Optimization outcomes: GBT gains, ridge worsens",
+    "source": "Stage 4 final_results.json; lower RMSE is better",
+    "notes": "Emphasize the matched comparison with each model\u2019s own Stage 3 baseline. Random GBT RMSE decreases by 6.25 percent and chronological GBT by 2.38 percent. The selected ridge model increases test RMSE by 3.32 and 1.43 percent, respectively. Those negative outcomes are retained; no test-driven replacement was made. Neither the gains nor the regressions are claimed statistically significant."
+  },
+  {
+    "slide": 11,
+    "title": "Paper comparison: contextual, not a controlled contest",
+    "source": "[1] Paper section 5.1; Stage 3 and Stage 4 saved results",
+    "notes": "Present only verified reported metrics. The paper\u2019s GBT R\u00b2 is 0.921 with RMSE 0.407. Our tuned random GBT has R\u00b2 0.919356 and RMSE 0.400524. Different target variances can produce a lower RMSE but a lower R\u00b2 across studies. Because exact rows, predictors, filtering and settings are unknown, there is no direct superiority claim. Chronological diagnostics are not compared against the paper\u2019s unknown partition."
+  },
+  {
+    "slide": 12,
+    "title": "Random versus chronological: different diagnostics",
+    "source": "Separate policy-specific results; no pooled headline score",
+    "notes": "Distinguish a randomly mixed same-time estimation task from estimation in a later period. Chronological GBT improves against its own baseline, but remains below the corresponding random R\u00b2. This is consistent with a harder or shifted evaluation distribution, but does not prove sensor drift caused the difference. Both protocols still use same-time inputs: chronological splitting alone does not turn the task into future forecasting."
+  },
+  {
+    "slide": 13,
+    "title": "Limitations and scientific interpretation",
+    "source": "Methodology and verification records; hypotheses are not measured causes",
+    "notes": "List the main limits plainly. Complete-case selection can change the population. Same-time reference NOx, NO2 and benzene require operational availability. The original paper\u2019s settings remain provisional. Tests have been inspected before, and one seed with few validation windows does not establish significance. Finally, local[2] demonstrates a programming architecture rather than cluster speedup or fault tolerance. These limitations constrain the scope of every conclusion."
+  },
+  {
+    "slide": 14,
+    "title": "Conclusion and defensible future work",
+    "source": "Stage 5: 16 final-result sets and 28 candidate sets independently recalculated",
+    "notes": "Summarize the contribution as an evidence chain: official source, deterministic preparation, frozen splits, training-only pipelines, bounded validation and preserved results. GBT has observed matched gains, while ridge does not generalize its validation advantage to these test sets. Future work could obtain the KNIME workflow, test sensor-only inputs on a common cohort, reserve new temporal test data and benchmark actual multiple-node execution. Those future steps were not performed here."
+  },
+  {
+    "slide": 15,
+    "title": "Questions",
+    "source": "References: report [1\u201310]; primary DOIs shown below",
+    "notes": "Invite questions on split integrity, leakage, Spark architecture and the negative ridge result. Be ready to explain that PT08.S1(CO) differs from CO(GT), that a training-mean baseline is not the test mean used in R\u00b2, and that validation success need not transfer to test data. Direct detailed reference questions to the report bibliography and reproducibility questions to the demonstration guide."
+  }
+]

@@ -1,0 +1,515 @@
+{
+  "artifacts": {
+    "data/prepared/baseline_rows.csv": {
+      "bytes": 1099888,
+      "sha256": "285240e85436807f4eb29fbc0a30d9a99538b2eb0bb0f1b175c1c915301c54d1"
+    },
+    "data/prepared/observations.csv": {
+      "bytes": 750194,
+      "sha256": "9a496c765067f30f3942964956caa4de8b872e511c61329dc376512d12c3d69c"
+    },
+    "data/prepared/sensor_only_rows.csv": {
+      "bytes": 1078248,
+      "sha256": "b265147396bebf6c0c329e91b2845fe5d3dc428643656889bd8c542bd07ab191"
+    },
+    "reports/column_audit.csv": {
+      "bytes": 2394,
+      "sha256": "f362406855d257ec7dad9786efc020ada692b1ee95f9596eec3197d62bf33f54"
+    },
+    "reports/data_dictionary.csv": {
+      "bytes": 2658,
+      "sha256": "8f68a223bb77a03567a57288b2f3957ee11ab5b1dd7b5520012ce8daf395d6f3"
+    },
+    "reports/missing_hours.csv": {
+      "bytes": 10,
+      "sha256": "2cd8ec3de6a07e1fd39676100db57ba62372e820c19812fee55899f65746e192"
+    },
+    "reports/row_disposition.csv": {
+      "bytes": 290770,
+      "sha256": "ba50c5930007aeb6ee96da6a8de78c20a41ab52e608efda59c6af055c40a61d3"
+    },
+    "reports/split_summary.csv": {
+      "bytes": 1493,
+      "sha256": "42dc0eba05dfcf36b5ea53d14aec072bb5f8a3c458c87539e278ac39d306962b"
+    },
+    "reports/timestamp_issues.csv": {
+      "bytes": 17,
+      "sha256": "9ce0774fc0de1112cbe21a0707ad066f8c47c5947d9686a7156677e6bf1ada59"
+    },
+    "reports/xlsx_comparison.csv": {
+      "bytes": 442,
+      "sha256": "24788cc108a970ef6877ccd565f918b647b82a2267ab12a6ba021a5765afdbd1"
+    }
+  },
+  "code_sha256": "6bbec1f9cd0c3b0fd552b34b8ec5e82aa73458cdb6e87b75d593286235d6ce67",
+  "cohorts": {
+    "baseline": {
+      "predictors_with_hour": [
+        "pt08_s1_co",
+        "c6h6_gt",
+        "pt08_s2_nmhc",
+        "nox_gt",
+        "pt08_s3_nox",
+        "no2_gt",
+        "pt08_s4_no2",
+        "pt08_s5_o3",
+        "temperature",
+        "relative_humidity",
+        "absolute_humidity",
+        "hour"
+      ],
+      "predictors_without_hour": [
+        "pt08_s1_co",
+        "c6h6_gt",
+        "pt08_s2_nmhc",
+        "nox_gt",
+        "pt08_s3_nox",
+        "no2_gt",
+        "pt08_s4_no2",
+        "pt08_s5_o3",
+        "temperature",
+        "relative_humidity",
+        "absolute_humidity"
+      ],
+      "rows": 6941,
+      "zero_targets": 0
+    },
+    "sensor_only": {
+      "predictors_with_hour": [
+        "pt08_s1_co",
+        "pt08_s2_nmhc",
+        "pt08_s3_nox",
+        "pt08_s4_no2",
+        "pt08_s5_o3",
+        "temperature",
+        "relative_humidity",
+        "absolute_humidity",
+        "hour"
+      ],
+      "predictors_without_hour": [
+        "pt08_s1_co",
+        "pt08_s2_nmhc",
+        "pt08_s3_nox",
+        "pt08_s4_no2",
+        "pt08_s5_o3",
+        "temperature",
+        "relative_humidity",
+        "absolute_humidity"
+      ],
+      "rows": 7344,
+      "zero_targets": 0
+    }
+  },
+  "counts": {
+    "baseline_predictor_exclusions_after_target_filter": 733,
+    "empty_columns": [
+      "Unnamed: 15",
+      "Unnamed: 16"
+    ],
+    "empty_rows": 114,
+    "meaningful_columns_including_date_time_and_target": 15,
+    "missing_co_targets": 1683,
+    "observations": 9357,
+    "raw_columns": 17,
+    "raw_rows": 9471,
+    "uci_claimed_features": 15,
+    "uci_claimed_instances": 9358,
+    "valid_co_targets": 7674
+  },
+  "dataset": {
+    "archive_url": "https://archive.ics.uci.edu/static/public/360/air%2Bquality.zip",
+    "doi": "10.24432/C59K5F",
+    "id": 360,
+    "name": "UCI Air Quality"
+  },
+  "discrepancies": [
+    "Raw 9471 x 17 includes 114 empty rows and two empty columns in the acquired CSV.",
+    "Observed nonempty CSV count is 9357; UCI metadata says 9358. Cause is unverified; no row is invented.",
+    "Observed timestamps end April 4, 2005; UCI prose says February 2005.",
+    "UCI API structured fields say no missing values, but its prose documents -200 and the CSV contains them.",
+    "UCI count of 15 variables includes Date, Time and CO target; it is not 15 model predictors."
+  ],
+  "protocol": {
+    "chronological_split": "Sort timestamp ascending; earliest floor(4*N/5) train, remainder test; zero embargo for same-time estimation with no lags.",
+    "excluded": [
+      "Date",
+      "Time",
+      "NMHC(GT)",
+      "Unnamed: 15",
+      "Unnamed: 16"
+    ],
+    "experiments": [
+      {
+        "hour": false,
+        "id": "E1",
+        "model": "LinearRegression",
+        "paper": {
+          "mae": 0.326,
+          "mape_pct": 26.3,
+          "r2": 0.888,
+          "rmse": 0.495
+        }
+      },
+      {
+        "hour": true,
+        "id": "E2",
+        "model": "LinearRegression",
+        "paper": {
+          "mae": 0.326,
+          "mape_pct": 24.6,
+          "r2": 0.889,
+          "rmse": 0.484
+        }
+      },
+      {
+        "hour": false,
+        "id": "E3",
+        "model": "DecisionTreeRegressor",
+        "paper": {
+          "mae": 2.07,
+          "mape_pct": 94.8,
+          "r2": -1.87,
+          "rmse": 2.47
+        }
+      },
+      {
+        "hour": false,
+        "id": "E4",
+        "model": "RandomForestRegressor",
+        "paper": {
+          "mae": 1.97,
+          "mape_pct": 90.2,
+          "r2": -1.56,
+          "rmse": 2.36
+        }
+      },
+      {
+        "hour": true,
+        "id": "E5",
+        "model": "RandomForestRegressor",
+        "paper": {
+          "mae": 1.99,
+          "mape_pct": 90.1,
+          "r2": -1.66,
+          "rmse": 2.37
+        }
+      },
+      {
+        "hour": true,
+        "id": "E6",
+        "model": "GBTRegressor",
+        "paper": {
+          "mae": 0.254,
+          "mape_pct": 19.3,
+          "r2": 0.921,
+          "rmse": 0.407
+        }
+      }
+    ],
+    "features": [
+      "pt08_s1_co",
+      "c6h6_gt",
+      "pt08_s2_nmhc",
+      "nox_gt",
+      "pt08_s3_nox",
+      "no2_gt",
+      "pt08_s4_no2",
+      "pt08_s5_o3",
+      "temperature",
+      "relative_humidity",
+      "absolute_humidity"
+    ],
+    "metrics": {
+      "compatibility": [
+        "mape_pct"
+      ],
+      "constant_target_r2": "Report undefined/null rather than force finite score.",
+      "mape_rule": "100*mean(abs((y-pred)/y)) over nonzero y only; report excluded-zero count. No epsilon substitution.",
+      "prediction_clipping": false,
+      "primary": [
+        "r2",
+        "rmse",
+        "mae"
+      ]
+    },
+    "missing_policy": "Replace numeric -200 with null. Delete rows missing target or any selected predictor. No imputation. Use identical rows with/without Hour.",
+    "model_parameters_planned": {
+      "DecisionTreeRegressor": {
+        "impurity": "variance",
+        "maxBins": 32,
+        "maxDepth": 5,
+        "minInfoGain": 0.0,
+        "minInstancesPerNode": 1,
+        "seed": 42
+      },
+      "GBTRegressor": {
+        "featureSubsetStrategy": "all",
+        "lossType": "squared",
+        "maxBins": 32,
+        "maxDepth": 5,
+        "maxIter": 20,
+        "minInfoGain": 0.0,
+        "minInstancesPerNode": 1,
+        "seed": 42,
+        "stepSize": 0.1,
+        "subsamplingRate": 1.0
+      },
+      "LinearRegression": {
+        "elasticNetParam": 0.0,
+        "fitIntercept": true,
+        "loss": "squaredError",
+        "maxIter": 100,
+        "regParam": 0.0,
+        "solver": "auto",
+        "standardization": false,
+        "tol": 1e-06
+      },
+      "RandomForestRegressor": {
+        "bootstrap": true,
+        "featureSubsetStrategy": "onethird",
+        "impurity": "variance",
+        "maxBins": 32,
+        "maxDepth": 5,
+        "minInfoGain": 0.0,
+        "minInstancesPerNode": 1,
+        "numTrees": 20,
+        "seed": 42,
+        "subsamplingRate": 1.0
+      }
+    },
+    "optional_feature": "hour",
+    "paper": {
+      "doi": "10.67065/f1nggh35",
+      "pdf_url": "https://aaireview.org/index.php/aair/article/download/4/4",
+      "reported_best_r2": 0.921,
+      "unknown": [
+        "complete predictors",
+        "critical-attribute deletion scope",
+        "cleaned row count",
+        "split mode and seed",
+        "normalizer type and fitting scope",
+        "learner hyperparameters",
+        "KNIME/node versions"
+      ],
+      "verified": "Text of publisher PDF sections 3.2-3.4 and Table 1 checked; appendix graphics not used to infer settings."
+    },
+    "parameter_note": "These are explicit project baseline choices, not claimed KNIME defaults. Stage 3 must persist extractParamMap including all remaining Spark defaults; changing statistical settings requires a new protocol version.",
+    "protocol_version": "stage2-v1.0",
+    "random_split": "Sort ascending SHA256(UTF8(str(seed) + | + timestamp formatted YYYY-MM-DDTHH:MM:SS)); first floor(4*N/5) train. Tie-break source_row.",
+    "scaler": {
+      "class": "pyspark.ml.feature.MinMaxScaler",
+      "fit_scope": "training partition only; refit inside every validation fold",
+      "hour_scaled_when_included": true,
+      "max": 1.0,
+      "min": 0.0,
+      "stage": "3; not fitted in Stage 2",
+      "target_scaled": false
+    },
+    "seed": 42,
+    "selection_rationale": "Use all non-sparse numeric predictors except target. Printed equation is not a definitive feature list. Sensor cohort excludes all reference-analyzer pollutant covariates.",
+    "sensor_features": [
+      "pt08_s1_co",
+      "pt08_s2_nmhc",
+      "pt08_s3_nox",
+      "pt08_s4_no2",
+      "pt08_s5_o3",
+      "temperature",
+      "relative_humidity",
+      "absolute_humidity"
+    ],
+    "stage3_runtime_plan": {
+      "driver_memory": "2g",
+      "java": "21",
+      "master": "local[2]",
+      "pyspark": "4.0.1",
+      "python": "3.12",
+      "spark.sql.shuffle.partitions": "4",
+      "status": "planned, not installed or tested in Stage 2",
+      "timestamp_type": "TIMESTAMP_NTZ"
+    },
+    "status": "PROVISIONAL experimental choices, frozen as version 1.0 for review and reproducibility",
+    "target": "co_gt",
+    "target_unit": "mg/m^3",
+    "task": "same-time CO estimation; forecast horizon zero",
+    "train_fraction": 0.8,
+    "train_size_rule": "floor(4*N/5)"
+  },
+  "protocol_sha256": "31bd557cacf2ab3e8588393ee835837700c991fc17065641eee07f2898bd1c25",
+  "schema_version": 1,
+  "software": {
+    "numpy": "2.3.5",
+    "openpyxl": "3.1.5",
+    "pandas": "2.2.3",
+    "python": "3.12.14"
+  },
+  "source_files": {
+    "AirQualityUCI.csv": {
+      "bytes": 785065,
+      "sha256": "13277ae5d8581e80b7be09d47c7d3d06fe9b8e957078f2cf6e859f955e62f996"
+    },
+    "AirQualityUCI.xlsx": {
+      "bytes": 1298197,
+      "sha256": "c92d102bb35cd4c0b42c0b6a1336c4065ccdca7069f80a6890ee1b7e3124bd5d"
+    },
+    "air_quality_official.zip": {
+      "bytes": 1543989,
+      "sha256": "d4a64013fb385288a8a48d9d193ca7079b2e1bbddf6f8d458feb8c08ab2b8a2a"
+    },
+    "uci_metadata.json": {
+      "bytes": 6242,
+      "sha256": "0a835f07d62fbc84b2253d6330f4f628a626b87680b40069558a72ee0b4c92ea"
+    }
+  },
+  "split_summary": [
+    {
+      "cohort": "baseline",
+      "first_timestamp": "2004-03-10T18:00:00",
+      "last_timestamp": "2005-04-04T13:00:00",
+      "partition": "train",
+      "rows": 5552,
+      "source_row_membership_sha256": "2816016648e0bbb4260696682ae7c4b7b8179d2afa6385d3c335e77e68d0eaa2",
+      "split": "random",
+      "target_max": 11.9,
+      "target_mean": 2.190994236311239,
+      "target_min": 0.1,
+      "target_std_sample": 1.4486260153467214
+    },
+    {
+      "cohort": "baseline",
+      "first_timestamp": "2004-03-11T02:00:00",
+      "last_timestamp": "2005-04-04T14:00:00",
+      "partition": "test",
+      "rows": 1389,
+      "source_row_membership_sha256": "9aff5595410dbeddf26bae9c9d7e61433269451801d70fe6664914b0915cad1c",
+      "split": "random",
+      "target_max": 10.2,
+      "target_mean": 2.148380129589633,
+      "target_min": 0.1,
+      "target_std_sample": 1.4109107711335114
+    },
+    {
+      "cohort": "baseline",
+      "first_timestamp": "2004-03-10T18:00:00",
+      "last_timestamp": "2005-01-30T14:00:00",
+      "partition": "train",
+      "rows": 5552,
+      "source_row_membership_sha256": "7839711857edba176a23878e94e02983032c01dce215650c76e25c2cd597f930",
+      "split": "chronological",
+      "target_max": 11.9,
+      "target_mean": 2.2292687319884728,
+      "target_min": 0.1,
+      "target_std_sample": 1.4688744381749377
+    },
+    {
+      "cohort": "baseline",
+      "first_timestamp": "2005-01-30T15:00:00",
+      "last_timestamp": "2005-04-04T14:00:00",
+      "partition": "test",
+      "rows": 1389,
+      "source_row_membership_sha256": "0a51108705a8d53144933a7d38c9b6abaf863b807c0a6dce9c6b0ab6ff1e7393",
+      "split": "chronological",
+      "target_max": 7.5,
+      "target_mean": 1.995392368610511,
+      "target_min": 0.1,
+      "target_std_sample": 1.3084657048754056
+    },
+    {
+      "cohort": "sensor_only",
+      "first_timestamp": "2004-03-10T18:00:00",
+      "last_timestamp": "2005-04-04T13:00:00",
+      "partition": "train",
+      "rows": 5875,
+      "source_row_membership_sha256": "f5872a084f006e00a5a510a6dbf4fffab9a7d17e9dd6f415d617d060c8a96d32",
+      "split": "random",
+      "target_max": 11.9,
+      "target_mean": 2.1375659574468084,
+      "target_min": 0.1,
+      "target_std_sample": 1.444995307634615
+    },
+    {
+      "cohort": "sensor_only",
+      "first_timestamp": "2004-03-11T02:00:00",
+      "last_timestamp": "2005-04-04T14:00:00",
+      "partition": "test",
+      "rows": 1469,
+      "source_row_membership_sha256": "b2faac6ec34ad97b08d36fd8d5ad0114ba6efd4835cf27ba0814a29bf0f79855",
+      "split": "random",
+      "target_max": 10.2,
+      "target_mean": 2.098298162014976,
+      "target_min": 0.1,
+      "target_std_sample": 1.4019074552974924
+    },
+    {
+      "cohort": "sensor_only",
+      "first_timestamp": "2004-03-10T18:00:00",
+      "last_timestamp": "2005-01-28T11:00:00",
+      "partition": "train",
+      "rows": 5875,
+      "source_row_membership_sha256": "1f4fd257609a1b0e3a82076672d4365e5300226bad7cfda65f3051c3cb63b356",
+      "split": "chronological",
+      "target_max": 11.9,
+      "target_mean": 2.174723404255319,
+      "target_min": 0.1,
+      "target_std_sample": 1.4650842919626348
+    },
+    {
+      "cohort": "sensor_only",
+      "first_timestamp": "2005-01-28T12:00:00",
+      "last_timestamp": "2005-04-04T14:00:00",
+      "partition": "test",
+      "rows": 1469,
+      "source_row_membership_sha256": "2b54c651d4be246696456bf0e35084baef688a582595325080883c8c81480726",
+      "split": "chronological",
+      "target_max": 7.5,
+      "target_mean": 1.949693669162696,
+      "target_min": 0.1,
+      "target_std_sample": 1.3008151819936316
+    }
+  ],
+  "stage": "2",
+  "status": "executed; provisional paper approximation; no models fitted",
+  "timestamps": {
+    "duplicates": 0,
+    "first": "2004-03-10T18:00:00",
+    "hour_values": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "invalid": 0,
+    "last": "2005-04-04T14:00:00",
+    "missing_grid_hours": 0,
+    "non_hourly_adjacent_intervals": 0,
+    "source_monotonic_increasing": true,
+    "spark_parse_format": "yyyy-MM-dd HH:mm:ss",
+    "spark_timestamp_recommendation": "TIMESTAMP_NTZ; otherwise document session timezone and preserve wall-clock hour",
+    "timezone": "unspecified source wall-clock time; no UTC conversion or DST correction"
+  },
+  "xlsx_check": {
+    "columns": 15,
+    "numeric_identity": "See xlsx_comparison.csv; do not substitute XLSX for CSV",
+    "rows": 9357,
+    "timestamps_identical": true
+  }
+}

@@ -1,0 +1,47 @@
+test_all_inner_memberships_exclude_outer_test (test_stage4.ArtifactTests.test_all_inner_memberships_exclude_outer_test) ... ok
+test_all_selection_locks_precede_all_final_evaluations (test_stage4.ArtifactTests.test_all_selection_locks_precede_all_final_evaluations) ... ok
+test_bounded_candidate_count_and_control_included (test_stage4.ArtifactTests.test_bounded_candidate_count_and_control_included) ... ok
+test_candidate_metrics_and_validation_ids_independently_recomputed (test_stage4.ArtifactTests.test_candidate_metrics_and_validation_ids_independently_recomputed) ... ok
+test_final_metrics_deltas_and_identical_test_rows (test_stage4.ArtifactTests.test_final_metrics_deltas_and_identical_test_rows) ... ok
+test_fold_assignment_deterministic_and_outcome_independent (test_stage4.ArtifactTests.test_fold_assignment_deterministic_and_outcome_independent) ... ok
+test_frozen_config_unchanged (test_stage4.ArtifactTests.test_frozen_config_unchanged) ... ok
+test_only_matched_predictors_and_no_target_transforms (test_stage4.ArtifactTests.test_only_matched_predictors_and_no_target_transforms) ... ok
+test_prior_files_unchanged (test_stage4.ArtifactTests.test_prior_files_unchanged) ... ok
+test_selection_is_validation_only_with_deterministic_ties (test_stage4.ArtifactTests.test_selection_is_validation_only_with_deterministic_ties) ... ok
+test_validation_scalers_learn_only_inner_training_rows (test_stage4.ArtifactTests.test_validation_scalers_learn_only_inner_training_rows) ... ok
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/12 04:34:11 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+test_candidate_parameters_are_fixed_and_leakage_rejected (test_stage4.SparkIntegrationTests.test_candidate_parameters_are_fixed_and_leakage_rejected) ... ok
+test_final_models_reload_and_predict_without_target (test_stage4.SparkIntegrationTests.test_final_models_reload_and_predict_without_target) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=7, family=2, type=1, proto=6, laddr=('127.0.0.1', 42294), raddr=('127.0.0.1', 46395)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=7, family=2, type=1, proto=6, laddr=('127.0.0.1', 44996), raddr=('127.0.0.1', 34011)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=7, family=2, type=1, proto=6, laddr=('127.0.0.1', 40052), raddr=('127.0.0.1', 45287)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=7, family=2, type=1, proto=6, laddr=('127.0.0.1', 52968), raddr=('127.0.0.1', 39989)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=7, family=2, type=1, proto=6, laddr=('127.0.0.1', 40818), raddr=('127.0.0.1', 44937)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=7, family=2, type=1, proto=6, laddr=('127.0.0.1', 42502), raddr=('127.0.0.1', 39927)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=7, family=2, type=1, proto=6, laddr=('127.0.0.1', 48384), raddr=('127.0.0.1', 39445)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=7, family=2, type=1, proto=6, laddr=('127.0.0.1', 53370), raddr=('127.0.0.1', 43017)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 32.124s
+
+OK

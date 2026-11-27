@@ -1,0 +1,17 @@
+raw_column,prepared_column,description,unit,uci_declared_type,spark_type,paper_baseline_role,sensor_weather_role,missing_encoding
+Date,timestamp,"Observation date, DD/MM/YYYY",not specified by UCI,Date,timestamp_ntz (merged Date + Time),excluded; retained for audit,excluded,empty
+Time,timestamp,"Observation time, HH.MM.SS",not specified by UCI,Categorical,timestamp_ntz (merged Date + Time),excluded; retained for audit,excluded,empty
+CO(GT),co_gt,True hourly averaged concentration CO in mg/m^3  (reference analyzer),mg/m^3,Integer,double,target,target,-200 or empty
+PT08.S1(CO),pt08_s1_co,hourly averaged sensor response (nominally  CO targeted),not specified by UCI,Categorical,double,PROVISIONAL predictor,PROVISIONAL predictor,-200 or empty
+NMHC(GT),nmhc_gt,True hourly averaged overall Non Metanic HydroCarbons concentration in microg/m^3 (reference analyzer),microg/m^3,Integer,double,excluded; retained for audit,excluded,-200 or empty
+C6H6(GT),c6h6_gt,True hourly averaged Benzene concentration  in microg/m^3 (reference analyzer),microg/m^3,Continuous,double,PROVISIONAL predictor,excluded,-200 or empty
+PT08.S2(NMHC),pt08_s2_nmhc,hourly averaged sensor response (nominally NMHC targeted),not specified by UCI,Categorical,double,PROVISIONAL predictor,PROVISIONAL predictor,-200 or empty
+NOx(GT),nox_gt,True hourly averaged NOx concentration  in ppb (reference analyzer),ppb,Integer,double,PROVISIONAL predictor,excluded,-200 or empty
+PT08.S3(NOx),pt08_s3_nox,hourly averaged sensor response (nominally NOx targeted),not specified by UCI,Categorical,double,PROVISIONAL predictor,PROVISIONAL predictor,-200 or empty
+NO2(GT),no2_gt,True hourly averaged NO2 concentration in microg/m^3 (reference analyzer),microg/m^3,Integer,double,PROVISIONAL predictor,excluded,-200 or empty
+PT08.S4(NO2),pt08_s4_no2,hourly averaged sensor response (nominally NO2 targeted),not specified by UCI,Categorical,double,PROVISIONAL predictor,PROVISIONAL predictor,-200 or empty
+PT08.S5(O3),pt08_s5_o3,hourly averaged sensor response (nominally O3 targeted),not specified by UCI,Categorical,double,PROVISIONAL predictor,PROVISIONAL predictor,-200 or empty
+T,temperature,Temperature,°C,Continuous,double,PROVISIONAL predictor,PROVISIONAL predictor,-200 or empty
+RH,relative_humidity,Relative Humidity,%,Continuous,double,PROVISIONAL predictor,PROVISIONAL predictor,-200 or empty
+AH,absolute_humidity,Absolute Humidity,not specified by UCI,Continuous,double,PROVISIONAL predictor,PROVISIONAL predictor,-200 or empty
+derived,hour,"Hour of source wall-clock timestamp, integer 0 to 23",hour,,integer,"E2, E5 and E6 only",optional feature,invalid timestamps stop preparation

@@ -1,0 +1,52 @@
+
+# Python environments and caches
+.venv*/
+venv/
+env/
+co-pyspark-venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+.plot_cache/
+
+# Temporary Spark files
+spark-warehouse/
+metastore_db/
+derby.log
+artifacts/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Packaged project archives
+*.zip
+!data/raw/air_quality_official.zip
+
+# Python environments and caches
+.venv*/
+venv/
+env/
+co-pyspark-venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+.plot_cache/
+
+# Temporary Spark files
+spark-warehouse/
+metastore_db/
+derby.log
+artifacts/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Packaged project archives
+*.zip
+!data/raw/air_quality_official.zip

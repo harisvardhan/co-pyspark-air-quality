@@ -1,0 +1,252 @@
+{
+  "baseline_sha256": "285240e85436807f4eb29fbc0a30d9a99538b2eb0bb0f1b175c1c915301c54d1",
+  "selected_splits": [
+    "random",
+    "chronological"
+  ],
+  "stage2_preservation": {
+    "all_unchanged": true,
+    "files_verified": 39
+  },
+  "stage2_protocol": {
+    "chronological_split": "Sort timestamp ascending; earliest floor(4*N/5) train, remainder test; zero embargo for same-time estimation with no lags.",
+    "excluded": [
+      "Date",
+      "Time",
+      "NMHC(GT)",
+      "Unnamed: 15",
+      "Unnamed: 16"
+    ],
+    "experiments": [
+      {
+        "hour": false,
+        "id": "E1",
+        "model": "LinearRegression",
+        "paper": {
+          "mae": 0.326,
+          "mape_pct": 26.3,
+          "r2": 0.888,
+          "rmse": 0.495
+        }
+      },
+      {
+        "hour": true,
+        "id": "E2",
+        "model": "LinearRegression",
+        "paper": {
+          "mae": 0.326,
+          "mape_pct": 24.6,
+          "r2": 0.889,
+          "rmse": 0.484
+        }
+      },
+      {
+        "hour": false,
+        "id": "E3",
+        "model": "DecisionTreeRegressor",
+        "paper": {
+          "mae": 2.07,
+          "mape_pct": 94.8,
+          "r2": -1.87,
+          "rmse": 2.47
+        }
+      },
+      {
+        "hour": false,
+        "id": "E4",
+        "model": "RandomForestRegressor",
+        "paper": {
+          "mae": 1.97,
+          "mape_pct": 90.2,
+          "r2": -1.56,
+          "rmse": 2.36
+        }
+      },
+      {
+        "hour": true,
+        "id": "E5",
+        "model": "RandomForestRegressor",
+        "paper": {
+          "mae": 1.99,
+          "mape_pct": 90.1,
+          "r2": -1.66,
+          "rmse": 2.37
+        }
+      },
+      {
+        "hour": true,
+        "id": "E6",
+        "model": "GBTRegressor",
+        "paper": {
+          "mae": 0.254,
+          "mape_pct": 19.3,
+          "r2": 0.921,
+          "rmse": 0.407
+        }
+      }
+    ],
+    "features": [
+      "pt08_s1_co",
+      "c6h6_gt",
+      "pt08_s2_nmhc",
+      "nox_gt",
+      "pt08_s3_nox",
+      "no2_gt",
+      "pt08_s4_no2",
+      "pt08_s5_o3",
+      "temperature",
+      "relative_humidity",
+      "absolute_humidity"
+    ],
+    "metrics": {
+      "compatibility": [
+        "mape_pct"
+      ],
+      "constant_target_r2": "Report undefined/null rather than force finite score.",
+      "mape_rule": "100*mean(abs((y-pred)/y)) over nonzero y only; report excluded-zero count. No epsilon substitution.",
+      "prediction_clipping": false,
+      "primary": [
+        "r2",
+        "rmse",
+        "mae"
+      ]
+    },
+    "missing_policy": "Replace numeric -200 with null. Delete rows missing target or any selected predictor. No imputation. Use identical rows with/without Hour.",
+    "model_parameters_planned": {
+      "DecisionTreeRegressor": {
+        "impurity": "variance",
+        "maxBins": 32,
+        "maxDepth": 5,
+        "minInfoGain": 0.0,
+        "minInstancesPerNode": 1,
+        "seed": 42
+      },
+      "GBTRegressor": {
+        "featureSubsetStrategy": "all",
+        "lossType": "squared",
+        "maxBins": 32,
+        "maxDepth": 5,
+        "maxIter": 20,
+        "minInfoGain": 0.0,
+        "minInstancesPerNode": 1,
+        "seed": 42,
+        "stepSize": 0.1,
+        "subsamplingRate": 1.0
+      },
+      "LinearRegression": {
+        "elasticNetParam": 0.0,
+        "fitIntercept": true,
+        "loss": "squaredError",
+        "maxIter": 100,
+        "regParam": 0.0,
+        "solver": "auto",
+        "standardization": false,
+        "tol": 1e-06
+      },
+      "RandomForestRegressor": {
+        "bootstrap": true,
+        "featureSubsetStrategy": "onethird",
+        "impurity": "variance",
+        "maxBins": 32,
+        "maxDepth": 5,
+        "minInfoGain": 0.0,
+        "minInstancesPerNode": 1,
+        "numTrees": 20,
+        "seed": 42,
+        "subsamplingRate": 1.0
+      }
+    },
+    "optional_feature": "hour",
+    "paper": {
+      "doi": "10.67065/f1nggh35",
+      "pdf_url": "https://aaireview.org/index.php/aair/article/download/4/4",
+      "reported_best_r2": 0.921,
+      "unknown": [
+        "complete predictors",
+        "critical-attribute deletion scope",
+        "cleaned row count",
+        "split mode and seed",
+        "normalizer type and fitting scope",
+        "learner hyperparameters",
+        "KNIME/node versions"
+      ],
+      "verified": "Text of publisher PDF sections 3.2-3.4 and Table 1 checked; appendix graphics not used to infer settings."
+    },
+    "parameter_note": "These are explicit project baseline choices, not claimed KNIME defaults. Stage 3 must persist extractParamMap including all remaining Spark defaults; changing statistical settings requires a new protocol version.",
+    "protocol_version": "stage2-v1.0",
+    "random_split": "Sort ascending SHA256(UTF8(str(seed) + | + timestamp formatted YYYY-MM-DDTHH:MM:SS)); first floor(4*N/5) train. Tie-break source_row.",
+    "scaler": {
+      "class": "pyspark.ml.feature.MinMaxScaler",
+      "fit_scope": "training partition only; refit inside every validation fold",
+      "hour_scaled_when_included": true,
+      "max": 1.0,
+      "min": 0.0,
+      "stage": "3; not fitted in Stage 2",
+      "target_scaled": false
+    },
+    "seed": 42,
+    "selection_rationale": "Use all non-sparse numeric predictors except target. Printed equation is not a definitive feature list. Sensor cohort excludes all reference-analyzer pollutant covariates.",
+    "sensor_features": [
+      "pt08_s1_co",
+      "pt08_s2_nmhc",
+      "pt08_s3_nox",
+      "pt08_s4_no2",
+      "pt08_s5_o3",
+      "temperature",
+      "relative_humidity",
+      "absolute_humidity"
+    ],
+    "stage3_runtime_plan": {
+      "driver_memory": "2g",
+      "java": "21",
+      "master": "local[2]",
+      "pyspark": "4.0.1",
+      "python": "3.12",
+      "spark.sql.shuffle.partitions": "4",
+      "status": "planned, not installed or tested in Stage 2",
+      "timestamp_type": "TIMESTAMP_NTZ"
+    },
+    "status": "PROVISIONAL experimental choices, frozen as version 1.0 for review and reproducibility",
+    "target": "co_gt",
+    "target_unit": "mg/m^3",
+    "task": "same-time CO estimation; forecast horizon zero",
+    "train_fraction": 0.8,
+    "train_size_rule": "floor(4*N/5)"
+  },
+  "stage3": {
+    "classification": "PROVISIONAL untuned paper baselines with separate chronological diagnostics",
+    "extra_statistical_experiments": "None; only six paper variants per split plus training-mean sanity controls",
+    "master": "local[2]",
+    "metrics": [
+      "r2",
+      "rmse",
+      "mae",
+      "mse",
+      "mape_pct"
+    ],
+    "model_parameters": "Unmodified model_parameters_planned from frozen Stage 2 protocol",
+    "partition_layout": "repartition(2, source_row), sortWithinPartitions(source_row); preserve split labels",
+    "protocol_version": "stage3-v1.0",
+    "pyspark_version": "4.0.1",
+    "runtime_note": "Per-model runtime includes fit, transform/materialization, evaluation, prediction export and model serialization; excludes startup and initial validation.",
+    "spark_conf": {
+      "spark.default.parallelism": "2",
+      "spark.driver.bindAddress": "127.0.0.1",
+      "spark.driver.host": "127.0.0.1",
+      "spark.driver.maxResultSize": "256m",
+      "spark.driver.memory": "2g",
+      "spark.memory.fraction": "0.4",
+      "spark.sql.adaptive.enabled": "false",
+      "spark.sql.execution.arrow.pyspark.enabled": "false",
+      "spark.sql.session.timeZone": "UTC",
+      "spark.sql.shuffle.partitions": "4",
+      "spark.sql.timestampType": "TIMESTAMP_NTZ",
+      "spark.ui.enabled": "false",
+      "spark.ui.showConsoleProgress": "false"
+    },
+    "stage2_protocol_sha256": "31bd557cacf2ab3e8588393ee835837700c991fc17065641eee07f2898bd1c25",
+    "timestamp_note": "UTC session setting ensures deterministic display; source values use TIMESTAMP_NTZ and are not claimed to be UTC instants."
+  },
+  "started_at_utc": "2026-11-11T21:55:07.739983+00:00",
+  "train_script_sha256": "d08518937890b7811a8b92a73110996ed4f72e632be005b3788bd513a0f81401"
+}

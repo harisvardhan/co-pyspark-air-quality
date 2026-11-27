@@ -1,0 +1,8 @@
+{
+  "model": "random_G2",
+  "saved_predictions_matched": 5,
+  "target_column_supplied_to_inference": false,
+  "training_performed": false,
+  "units": "mg/m^3",
+  "spark_version": "4.0.1"
+}

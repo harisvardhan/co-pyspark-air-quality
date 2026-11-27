@@ -1,0 +1,24 @@
+{
+  "archive_url": "https://archive.ics.uci.edu/static/public/360/air%2Bquality.zip",
+  "files": {
+    "AirQualityUCI.csv": {
+      "bytes": 785065,
+      "sha256": "13277ae5d8581e80b7be09d47c7d3d06fe9b8e957078f2cf6e859f955e62f996"
+    },
+    "AirQualityUCI.xlsx": {
+      "bytes": 1298197,
+      "sha256": "c92d102bb35cd4c0b42c0b6a1336c4065ccdca7069f80a6890ee1b7e3124bd5d"
+    },
+    "air_quality_official.zip": {
+      "bytes": 1543989,
+      "sha256": "d4a64013fb385288a8a48d9d193ca7079b2e1bbddf6f8d458feb8c08ab2b8a2a"
+    },
+    "uci_metadata.json": {
+      "bytes": 6242,
+      "sha256": "0a835f07d62fbc84b2253d6330f4f628a626b87680b40069558a72ee0b4c92ea"
+    }
+  },
+  "meaning": "First acquisition/verification in this project; pre-existing files are verified, not redownloaded.",
+  "metadata_url": "https://archive.ics.uci.edu/api/dataset?id=360",
+  "recorded_at_utc": "2026-11-11T21:34:26.806472+00:00"
+}

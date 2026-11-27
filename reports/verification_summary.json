@@ -1,0 +1,14 @@
+{
+  "unit_tests_passed": 13,
+  "notebook_code_cells_executed": 6,
+  "notebook_execution": "Local Python execution of notebook cells, not Colab UI",
+  "fresh_download_notebook_prepared_files_identical": {
+    "data/prepared/sensor_only_rows.csv": true,
+    "data/prepared/observations.csv": true,
+    "data/prepared/baseline_rows.csv": true
+  },
+  "audit_peak_resident_memory_kib_linux": 91312,
+  "models_trained": 0,
+  "system_packages_installed": 0,
+  "pyspark_installed": false
+}

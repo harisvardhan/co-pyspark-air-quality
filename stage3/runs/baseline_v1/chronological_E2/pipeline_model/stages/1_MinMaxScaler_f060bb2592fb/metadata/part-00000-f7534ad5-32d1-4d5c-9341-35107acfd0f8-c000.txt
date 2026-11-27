@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.MinMaxScalerModel","timestamp":1794434171525,"sparkVersion":"4.0.1","uid":"MinMaxScaler_f060bb2592fb","paramMap":{"inputCol":"raw_features","max":1.0,"outputCol":"features","min":0.0},"defaultParamMap":{"max":1.0,"outputCol":"MinMaxScaler_f060bb2592fb__output","min":0.0}}

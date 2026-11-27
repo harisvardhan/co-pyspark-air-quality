@@ -1,0 +1,564 @@
+[
+  {
+    "doi": "10.67065/f1nggh35",
+    "title": [
+      "Machine Learning\u2013Driven Carbon Monoxide Prediction: A Case Study Using the UCI Air Quality Dataset"
+    ],
+    "authors": [
+      {
+        "given": "Manzur",
+        "family": "Ashraf",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Sydney International School of Technology and Commerce"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kishan",
+        "family": "Moradiya",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Sydney International School of Technology and Commerce"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "The Australian Journal of Artificial Intelligence Review"
+    ],
+    "volume": "1",
+    "issue": "1",
+    "page": null,
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "doi": "10.1016/j.snb.2007.09.060",
+    "title": [
+      "On field calibration of an electronic nose for benzene estimation in an urban pollution monitoring scenario"
+    ],
+    "authors": [
+      {
+        "given": "S.",
+        "family": "De Vito",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "E.",
+        "family": "Massera",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M.",
+        "family": "Piga",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "L.",
+        "family": "Martinotto",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "G.",
+        "family": "Di Francia",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Sensors and Actuators B: Chemical"
+    ],
+    "volume": "129",
+    "issue": "2",
+    "page": "750-757",
+    "published": {
+      "date-parts": [
+        [
+          2008,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "doi": "10.1023/A:1010933404324",
+    "title": [
+      "Random Forests"
+    ],
+    "authors": [
+      {
+        "given": "Leo",
+        "family": "Breiman",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Machine Learning"
+    ],
+    "volume": "45",
+    "issue": "1",
+    "page": "5-32",
+    "published": {
+      "date-parts": [
+        [
+          2001,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "doi": "10.1214/aos/1013203451",
+    "title": [
+      "Greedy function approximation: A gradient boosting machine."
+    ],
+    "authors": [
+      {
+        "given": "Jerome H.",
+        "family": "Friedman",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "The Annals of Statistics"
+    ],
+    "volume": "29",
+    "issue": "5",
+    "page": "1189-1232",
+    "published": {
+      "date-parts": [
+        [
+          2001,
+          10,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "doi": "10.1080/00401706.1970.10488634",
+    "title": [
+      "Ridge Regression: Biased Estimation for Nonorthogonal Problems"
+    ],
+    "authors": [
+      {
+        "given": "Arthur E.",
+        "family": "Hoerl",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Delaware and E. 1. du Pont de Nemours & Co"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Robert W.",
+        "family": "Kennard",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Delaware and E. 1. du Pont de Nemours & Co"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Technometrics"
+    ],
+    "volume": "12",
+    "issue": "1",
+    "page": "55-67",
+    "published": {
+      "date-parts": [
+        [
+          1970,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "doi": "10.1111/j.1467-9868.2005.00503.x",
+    "title": [
+      "Regularization and Variable Selection Via the Elastic Net"
+    ],
+    "authors": [
+      {
+        "given": "Hui",
+        "family": "Zou",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Stanford University , USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Trevor",
+        "family": "Hastie",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Stanford University , USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Journal of the Royal Statistical Society Series B: Statistical Methodology"
+    ],
+    "volume": "67",
+    "issue": "2",
+    "page": "301-320",
+    "published": {
+      "date-parts": [
+        [
+          2005,
+          3,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "doi": "10.1145/2934664",
+    "title": [
+      "Apache Spark"
+    ],
+    "authors": [
+      {
+        "given": "Matei",
+        "family": "Zaharia",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Stanford University, Stanford, CA and Databricks, San Francisco, CA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Reynold S.",
+        "family": "Xin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Databricks, San Francisco, CA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Patrick",
+        "family": "Wendell",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Databricks, San Francisco, CA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tathagata",
+        "family": "Das",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Databricks, San Francisco, CA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael",
+        "family": "Armbrust",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Databricks, San Francisco, CA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ankur",
+        "family": "Dave",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of California, Berkeley"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xiangrui",
+        "family": "Meng",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Databricks, San Francisco, CA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Josh",
+        "family": "Rosen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Databricks, San Francisco, CA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shivaram",
+        "family": "Venkataraman",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of California, Berkeley"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael J.",
+        "family": "Franklin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Chicago and University of California, Berkeley"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ali",
+        "family": "Ghodsi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of California, Berkeley"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Joseph",
+        "family": "Gonzalez",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of California, Berkeley"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Scott",
+        "family": "Shenker",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of California, Berkeley"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ion",
+        "family": "Stoica",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of California, Berkeley"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Communications of the ACM"
+    ],
+    "volume": "59",
+    "issue": "11",
+    "page": "56-65",
+    "published": {
+      "date-parts": [
+        [
+          2016,
+          10,
+          28
+        ]
+      ]
+    }
+  }
+]

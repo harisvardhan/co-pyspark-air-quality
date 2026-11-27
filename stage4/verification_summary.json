@@ -1,0 +1,31 @@
+{
+  "stage4_tests_passed": 13,
+  "test_seconds": 32.124,
+  "test_log_sha256": "6429ec89495986f314b208d526636ca58659dcf1bbbcf82eb384e489b768755a",
+  "preservation": {
+    "verified_unchanged_files": 428
+  },
+  "prior_archives_unchanged": {
+    "CO_PySpark_Project.zip": "fdc7317ad8459793377132f9fee6c0de95f0593a3c90794757b8b2e6c8004406",
+    "CO_PySpark_Project_Stage3.zip": "c10b109a7d705c6d798a84e23fd6a823522cae651521354287ba79c94029e275"
+  },
+  "stage3_summary_verified": true,
+  "selection_locked_before_test_evaluation": true,
+  "validation_fits": 42,
+  "final_model_fits": 4,
+  "outer_test_rows_per_final_model": 1389,
+  "total_optimization_seconds": 438.49598273300035,
+  "search_or_training_failures": [],
+  "nonfatal_warnings": [
+    "Native Hadoop Java fallback",
+    "Unregularized LR warning for unchanged controls",
+    "Spark plan-display truncation",
+    "Spark broadcast-block cleanup warning",
+    "PySpark socket ResourceWarnings during tests"
+  ],
+  "plotting_cache_issue": "Initial read-only home cache warning resolved by configuring project-local plotting cache; no model or candidate changed",
+  "charts_visually_inspected": true,
+  "source_snapshot_matches_current_optimizer": true,
+  "statistical_significance_claimed": false,
+  "final_academic_report_or_presentation_started": false
+}

@@ -1,0 +1,45 @@
+{
+  "features": [
+    "pt08_s1_co",
+    "c6h6_gt",
+    "pt08_s2_nmhc",
+    "nox_gt",
+    "pt08_s3_nox",
+    "no2_gt",
+    "pt08_s4_no2",
+    "pt08_s5_o3",
+    "temperature",
+    "relative_humidity",
+    "absolute_humidity",
+    "hour"
+  ],
+  "train_only_verified": true,
+  "training_max": [
+    2040.0,
+    41.2,
+    1795.0,
+    891.0,
+    1935.0,
+    233.0,
+    2746.0,
+    2475.0,
+    44.6,
+    83.2,
+    2.1806,
+    23.0
+  ],
+  "training_min": [
+    716.0,
+    0.5,
+    448.0,
+    2.0,
+    393.0,
+    2.0,
+    955.0,
+    263.0,
+    6.3,
+    9.2,
+    0.3754,
+    0.0
+  ]
+}

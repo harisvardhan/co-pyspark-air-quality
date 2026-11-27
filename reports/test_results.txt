@@ -1,0 +1,18 @@
+test_baseline_is_exact_complete_case_cohort (test_stage2.Stage2Tests.test_baseline_is_exact_complete_case_cohort) ... ok
+test_decimal_and_sentinel_handling (test_stage2.Stage2Tests.test_decimal_and_sentinel_handling) ... ok
+test_duplicate_timestamps_fail_closed (test_stage2.Stage2Tests.test_duplicate_timestamps_fail_closed) ... ok
+test_export_artifacts_and_measured_counts (test_stage2.Stage2Tests.test_export_artifacts_and_measured_counts) ... ok
+test_invalid_timestamp_is_reported (test_stage2.Stage2Tests.test_invalid_timestamp_is_reported) ... ok
+test_malformed_numeric_value_is_not_silently_imputed (test_stage2.Stage2Tests.test_malformed_numeric_value_is_not_silently_imputed) ... ok
+test_modified_raw_file_is_rejected_without_overwrite (test_stage2.Stage2Tests.test_modified_raw_file_is_rejected_without_overwrite) ... ok
+test_official_snapshot_integrity (test_stage2.Stage2Tests.test_official_snapshot_integrity) ... ok
+test_original_hour_grid (test_stage2.Stage2Tests.test_original_hour_grid) ... ok
+test_partitions_are_disjoint_and_exhaustive (test_stage2.Stage2Tests.test_partitions_are_disjoint_and_exhaustive) ... ok
+test_rerun_reproduces_prepared_data_audits_and_manifest (test_stage2.Stage2Tests.test_rerun_reproduces_prepared_data_audits_and_manifest) ... ok
+test_sensor_cohort_and_feature_whitelist (test_stage2.Stage2Tests.test_sensor_cohort_and_feature_whitelist) ... ok
+test_split_is_independent_of_input_order_and_target_values (test_stage2.Stage2Tests.test_split_is_independent_of_input_order_and_target_values) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 3.779s
+
+OK
